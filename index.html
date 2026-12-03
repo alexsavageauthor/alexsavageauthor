@@ -1813,8 +1813,8 @@
   <div class="container">
     <div class="newsletter-block reveal">
       <h2>Want the next book before the algorithm finds it?</h2>
-      <p class="lead-copy">Sign up and the free novella comes straight away, then three emails about the books over the next couple of weeks. After that it’s new releases, sales and the odd book from an author friend.</p>
-      <p style="margin: 0 0 26px;"><a class="btn btn-primary" href="https://dl.bookfunnel.com/vhv0c6fvo0" target="_blank" rel="noopener">Get the free novella →</a></p>
+      <p class="lead-copy">Sign up and the free novella, <em>A Day in the Life of a Battle Mage</em>, comes straight away, then three emails about the books over the next couple of weeks. After that it’s new releases, sales and the odd book from an author friend.</p>
+      <p style="margin: 0 0 26px;"><a class="btn btn-primary" href="https://dl.bookfunnel.com/vhv0c6fvo0" target="_blank" rel="noopener">Get <em>A Day in the Life of a Battle Mage</em> free →</a></p>
 
       <form class="newsletter-form" id="ns-form" action="https://assets.mailerlite.com/jsonp/2489284/forms/192551302038815894/subscribe" method="post" novalidate>
         <label for="ns-email" class="sr-only">Email address</label>
@@ -1822,6 +1822,7 @@
         <input type="hidden" name="ml-submit" value="1" />
         <button type="submit">Subscribe</button>
       </form>
+      <div id="ns-error" role="alert" style="display: none; margin-top: 14px; color: #FF9DB0; font-size: 15px;">That didn&rsquo;t go through. Check the address and try again, or use the free book button above.</div>
       <div id="ns-confirm" class="newsletter-confirm" role="status" aria-live="polite">Sent. Check your inbox — talk soon.</div>
 
       <p style="margin: 18px 0 0; font-size: 14px; color: var(--muted);">Prefer zero email? <a href="https://links.alexsavageauthor.com/author" target="_blank" rel="noopener" style="color: var(--gold);">Follow Alex on Amazon</a> — one click, and Amazon pings you on release day.</p>
@@ -1933,17 +1934,27 @@
         document.getElementById('ns-email').focus();
         return;
       }
-      try {
-        fetch(f.action, {
-          method: 'POST',
-          mode: 'no-cors',
-          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-          body: new URLSearchParams(new FormData(f)).toString()
-        });
-      } catch (e) { /* no-op */ }
-      f.style.display = 'none';
-      c.classList.add('show');
-      if (window.plausible) { try { window.plausible('Newsletter Signup'); } catch(e){} }
+      var btn = f.querySelector('button[type="submit"]');
+      var err = document.getElementById('ns-error');
+      if (btn) { btn.disabled = true; btn.textContent = 'Sending…'; }
+      if (err) err.style.display = 'none';
+      function fail() {
+        if (btn) { btn.disabled = false; btn.textContent = 'Subscribe'; }
+        if (err) err.style.display = 'block';
+      }
+      /* MailerLite answers with JSON ({"success":true}) and allows cross-origin reads,
+         so only show the confirmation when it actually says yes (fixed 2026-12-03). */
+      fetch(f.action, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams(new FormData(f)).toString()
+      }).then(function(r) { return r.json(); }).then(function(d) {
+        if (d && d.success) {
+          f.style.display = 'none';
+          c.classList.add('show');
+          if (window.plausible) { try { window.plausible('Newsletter Signup'); } catch(e){} }
+        } else { fail(); }
+      }).catch(fail);
     });
   })();
 
