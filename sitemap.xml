@@ -257,7 +257,7 @@
   <!-- Subgenre landing pages -->
   <url>
     <loc>https://alexsavageauthor.com/magic-academy-haremlit.html</loc>
-    <lastmod>2026-05-16</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -277,7 +277,7 @@
   </url>
   <url>
     <loc>https://alexsavageauthor.com/single-dad-litrpg.html</loc>
-    <lastmod>2026-05-16</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -307,6 +307,12 @@
   </url>
   <url>
     <loc>https://alexsavageauthor.com/patreon.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://alexsavageauthor.com/healer-litrpg.html</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
