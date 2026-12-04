@@ -2263,10 +2263,13 @@ nav.jump a:hover {
   overflow-wrap: break-word;
   line-height: 1.5;
 }
-@media (min-width: 601px) {
+@media (min-width: 1000px) {
   .tbl-wrap table.picks td:nth-child(4) {
     white-space: nowrap;
   }
+}
+@media (max-width: 640px) {
+  .tbl-wrap table.picks { min-width: 0; }
 }
 @media (max-width: 600px) {
   .tbl-wrap table.picks { min-width: 0; width: 100%; }
