@@ -464,12 +464,12 @@ nav.site .links a.nav-accent:hover {
 
 /* ───────── Hero Section ───────── */
 header.hero {
-  padding: 56px 0 64px;
+  padding: 40px 0 44px;
 }
 
 @media (min-width: 900px) {
   header.hero {
-    padding: 72px 0 88px;
+    padding: 52px 0 52px;
   }
 }
 

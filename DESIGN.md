@@ -59,3 +59,9 @@
 - **No copy rewriting:** Preserve all existing hooks, series titles, blurbs, Amazon/Patreon links, and author bio verbatim.
 - **No drop-shadow soup or neon glows:** Use crisp `1px` borders and subtle surface contrast (`#121214` vs `#1A1A1E`) for depth.
 - **No marathon scroll:** Keep full book-by-book lists and Audible breakdowns on the individual series pages; the homepage is a fast, high-converting router.
+
+## 7. Shared Secondary Components
+- **Static Guide Link Row (`.matcher-guides`):** Placed inside the homepage matcher panel below the filter buttons, separated by a `1px solid var(--border-subtle)` top rule. Monospace label (`READER'S GUIDES`) in `--text-muted` above a wrapping row of quiet `--text-secondary` links (`--accent-secondary` on hover) pointing to all 12 reader's guides.
+- **Next-in-Series Card (`.next-book`):** Used at the bottom of individual book pages. `--bg-surface` panel, `1px solid var(--border-subtle)`, `4px` corners, 2-column grid (`120px` `2:3` cover + copy column, stacking on mobile). Eyebrow in `JetBrains Mono` uppercase `--accent-secondary`, title in `Oswald`, primary Amazon CTA in `--accent-primary`.
+- **Formats Line (`p.formats`):** Placed directly beneath the primary action row on book pages. Rendered in `JetBrains Mono` (`12px`, `--text-secondary`) with underlined `--accent-secondary` links to Paperback, Audiobook, Hardcover, German, and Spanish editions via `links.alexsavageauthor.com`.
+- **Reader's Guide Entries (`.container > .pick` & `.g-sec`):** Unified `65ch` measure for all intros, lead-ins, entry prose, and Q&A blocks. Single `1px solid var(--border-subtle)` dividers (no double rules between the last pick and the next section heading). Comparison tables (`.tbl-wrap table.picks`) scroll horizontally on mobile with pure-CSS sticky headers and underlined `--accent-secondary` series links in the first column.

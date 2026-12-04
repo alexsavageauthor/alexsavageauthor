@@ -373,6 +373,7 @@
 
 <!-- ════════════ PICK YOUR POISON SERIES MATCHER ════════════ -->
 <section class="site-section" id="matcher" aria-labelledby="matcher-heading">
+  <span id="books"></span>
   <div class="container">
     <div class="section-header">
       <span class="section-index">01 // Pick Your Poison</span>
@@ -840,27 +841,7 @@
     });
   })();
 
-  /* Mobile menu toggle */
-  (function () {
-    var toggle = document.querySelector('.nav-toggle');
-    var menu = document.getElementById('mobile-menu');
-    if (!toggle || !menu) return;
-    function setOpen(open) {
-      menu.classList.toggle('open', open);
-      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-      toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-      toggle.textContent = open ? '✕' : '☰';
-    }
-    toggle.addEventListener('click', function () {
-      setOpen(!menu.classList.contains('open'));
-    });
-    menu.addEventListener('click', function (e) {
-      if (e.target.closest('a')) setOpen(false);
-    });
-    document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && menu.classList.contains('open')) setOpen(false);
-    });
-  })();
 </script>
+<script src="assets/mobile-nav.js" defer></script>
 </body>
 </html>
