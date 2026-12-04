@@ -2594,3 +2594,67 @@ nav.jump a:hover {
 .series-book-link:hover {
   color: var(--accent-secondary);
 }
+
+/* ───────── Reader's Guides: Unified 65ch Measure & Rhythm (Task 4) ───────── */
+.g-intro,
+.genre-prose,
+.faq {
+  max-width: 65ch;
+}
+
+.g-sec > p,
+.g-sec p,
+.faq p {
+  max-width: 65ch;
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--text-secondary);
+}
+
+.g-sec > p {
+  margin: 0 0 16px;
+}
+
+.faq h3 {
+  margin: 28px 0 8px;
+  cursor: default;
+}
+.faq h3:first-child {
+  margin-top: 0;
+}
+.faq p {
+  margin: 0 0 16px;
+}
+
+nav.jump > span {
+  flex-basis: 100%;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+}
+
+/* Prevent double rule between last numbered pick and next .g-sec top border */
+.container > .pick:last-child {
+  border-bottom: none;
+}
+
+/* Comparison table: clear link styling on series column + pure-CSS sticky header */
+.tbl-wrap table.picks thead th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background-color: var(--bg-primary);
+}
+.tbl-wrap table.picks td:first-child a {
+  color: var(--accent-secondary);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.tbl-wrap table.picks td:first-child a:hover {
+  color: var(--text-primary);
+}
