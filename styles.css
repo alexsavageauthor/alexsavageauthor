@@ -2668,3 +2668,8 @@ nav.jump > span {
   .tbl-wrap table.picks th, .tbl-wrap table.picks td { padding: 11px 10px; }
 }
 .g-sec p.free-note { color: var(--text-muted); font-size: 0.95em; }
+
+@media (max-width: 360px) {
+  .tbl-wrap table.picks { font-size: 13px; }
+  .tbl-wrap table.picks th, .tbl-wrap table.picks td { padding: 10px 7px; overflow-wrap: anywhere; }
+}
