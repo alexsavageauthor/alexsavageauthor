@@ -1,10 +1,8 @@
 <!doctype html>
-<html lang="en" class="no-js">
+<html lang="en">
 <head>
 <meta charset="utf-8" />
-<script>document.documentElement.className=document.documentElement.className.replace("no-js","js");</script>
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-
 
 <title>Alex Savage — Action Haremlit &amp; LitRPG Author</title>
 <meta name="description" content="Action haremlit and LitRPG by Alex Savage. Choose a series, find the reading order or get a free Ravenwick Academy story." />
@@ -35,13 +33,15 @@
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
 <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png" />
 <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png" />
-<meta name="theme-color" content="#160C24" />
+<meta name="theme-color" content="#121214" />
 
-<!-- Fonts: Fraunces (display + italic), Inter (body), Caveat (accents). Non-blocking. -->
+<!-- Fonts: Oswald (display), Inter (body), JetBrains Mono (metadata). Non-blocking. -->
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,300;1,400&family=Inter:wght@400;500;600&family=Caveat:wght@400;600&display=swap" />
-<noscript><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,300;1,400&family=Inter:wght@400;500;600&family=Caveat:wght@400;600&display=swap" rel="stylesheet" /></noscript>
+<link rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Oswald:wght@600;700&display=swap" />
+<noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Oswald:wght@600;700&display=swap" rel="stylesheet" /></noscript>
+
+<link rel="stylesheet" href="styles.css" />
 
 <!-- Privacy-friendly analytics by Plausible -->
 <script defer data-domain="alexsavageauthor.com" src="https://plausible.io/js/script.js"></script>
@@ -122,7 +122,7 @@
       "description": "A Pittsburgh ER nurse is yanked into a dying world mid-trauma — a system bracer on his wrist, a mercenary free company at his back, and three women who each decide he's theirs to keep alive.",
       "author": { "@id": "https://alexsavageauthor.com/#author" },
       "numberOfItems": 3,
-      "genre": ["Action Haremlit", "Isekai", "Progression Fantasy", "Grimdark"]
+      "genre": ["Healer LitRPG", "Action Haremlit", "Isekai", "Progression Fantasy"]
     },
     {
       "@type": "BookSeries",
@@ -299,1610 +299,393 @@
   ]
 }
 </script>
-
-<style>
-  :root {
-    --bg: #160C24;
-    --bg-2: #1F1336;
-    --surface: #271847;
-    --surface-2: #321F58;
-    --line: rgba(255,255,255,0.08);
-    --gold: #E8B756;
-    --gold-soft: #F4D27A;
-    --coral: #FF7E94;
-    --coral-soft: #FFB1BD;
-    --cream: #F5EFE6;
-    --muted: #B1A2CC;
-    --shadow: 0 24px 60px rgba(0,0,0,0.45);
-    --shadow-lg: 0 40px 100px rgba(0,0,0,0.55);
-    --radius: 14px;
-  }
-
-  *,*::before,*::after { box-sizing: border-box; }
-  html, body { margin: 0; padding: 0; }
-
-  body {
-    background: radial-gradient(1200px 700px at 80% -10%, rgba(232,183,86,0.12), transparent 60%),
-                radial-gradient(900px 600px at -10% 20%, rgba(255,126,148,0.10), transparent 60%),
-                linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 100%);
-    color: var(--cream);
-    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    font-weight: 400;
-    line-height: 1.6;
-    min-height: 100vh;
-    overflow-x: hidden;
-  }
-
-  a { color: inherit; text-decoration: none; }
-  img { max-width: 100%; display: block; }
-
-  .sr-only {
-    position: absolute; width: 1px; height: 1px;
-    padding: 0; margin: -1px; overflow: hidden;
-    clip: rect(0,0,0,0); white-space: nowrap; border: 0;
-  }
-
-  .container {
-    width: min(1180px, 92vw);
-    margin-inline: auto;
-  }
-
-  /* ───────── Nav ───────── */
-  nav.site {
-    position: sticky;
-    top: 0;
-    z-index: 50;
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
-    background: rgba(22, 12, 36, 0.72);
-    border-bottom: 1px solid var(--line);
-  }
-  nav.site .row {
-    display: flex; align-items: center; justify-content: space-between;
-    padding: 16px 0;
-  }
-  nav.site .brand {
-    display: flex; align-items: center; gap: 12px;
-    font-family: "Fraunces", serif;
-    font-weight: 600;
-    font-size: 18px;
-    letter-spacing: 0.04em;
-  }
-  nav.site .brand .mark {
-    width: 44px; height: 44px;
-    flex-shrink: 0;
-    filter: drop-shadow(0 4px 10px rgba(0,0,0,0.45));
-  }
-  nav.site .brand .mark img {
-    width: 100%; height: 100%;
-    display: block;
-  }
-  nav.site .links {
-    display: flex; gap: 28px;
-    font-size: 13px;
-    font-weight: 500;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--muted);
-  }
-  nav.site .links a { transition: color 0.2s ease; }
-  nav.site .links a:hover { color: var(--gold); }
-
-  /* Mobile nav */
-  .nav-toggle {
-    display: none;
-    background: none;
-    border: 1px solid rgba(245,239,230,0.25);
-    color: var(--cream);
-    width: 44px; height: 44px;
-    border-radius: 8px;
-    align-items: center;
-    justify-content: center;
-    font-size: 20px;
-    cursor: pointer;
-    transition: border-color 0.2s ease, color 0.2s ease;
-  }
-  .nav-toggle:hover { border-color: var(--gold); color: var(--gold); }
-  @media (max-width: 720px) {
-    .nav-toggle { display: flex; }
-    nav.site .links { display: none; }
-  }
-
-  .mobile-menu {
-    display: none;
-    position: absolute;
-    top: 100%; left: 0; right: 0;
-    background: rgba(22, 12, 36, 0.98);
-    border-bottom: 1px solid var(--line);
-    padding: 16px 0;
-    z-index: 60;
-  }
-  .mobile-menu.open { display: block; }
-  .mobile-menu a {
-    display: block;
-    padding: 14px 24px;
-    font-size: 15px;
-    color: var(--cream);
-    border-bottom: 1px solid rgba(255,255,255,0.06);
-  }
-  .mobile-menu a:last-child { border-bottom: none; }
-  .mobile-menu a:hover { background: rgba(232,183,86,0.08); color: var(--gold); }
-  .mobile-menu a.active { color: var(--gold); }
-
-  /* ───────── Hero ───────── */
-  header.hero {
-    padding: 80px 0 70px;
-    position: relative;
-  }
-  header.hero .grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 50px;
-    align-items: center;
-  }
-  @media (max-width: 900px) {
-    header.hero .grid { grid-template-columns: 1fr; gap: 60px; }
-  }
-
-  h1.name {
-    font-family: "Fraunces", serif;
-    font-weight: 600;
-    font-size: clamp(46px, 9vw, 116px);
-    line-height: 0.95;
-    letter-spacing: -0.02em;
-    margin: 0 0 18px;
-    color: var(--cream);
-  }
-
-  .kicker {
-    font-family: "Caveat", cursive;
-    font-size: 22px;
-    color: var(--coral);
-    margin-top: 6px;
-    margin-bottom: 0;
-  }
-
-  .tagline {
-    font-family: "Fraunces", serif;
-    font-style: italic;
-    font-weight: 300;
-    font-size: clamp(20px, 2.4vw, 28px);
-    line-height: 1.35;
-    color: var(--cream);
-    max-width: 520px;
-    margin: 16px 0 32px;
-    opacity: 0.92;
-  }
-
-  .cta-row {
-    display: flex; flex-wrap: wrap; gap: 12px;
-    margin-top: 8px;
-  }
-
-  .btn {
-    display: inline-flex; align-items: center; gap: 10px;
-    padding: 14px 22px;
-    border-radius: 999px;
-    font-family: "Inter", sans-serif;
-    font-weight: 600;
-    font-size: 13px;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease, border-color 0.2s ease;
-    cursor: pointer;
-    border: 1px solid transparent;
-    white-space: nowrap;
-  }
-  .btn-primary {
-    background: var(--gold);
-    color: #2A1B0F;
-    box-shadow: 0 8px 24px rgba(232,183,86,0.25);
-  }
-  .btn-primary:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 12px 32px rgba(232,183,86,0.35);
-    background: var(--gold-soft);
-  }
-  .btn-coral {
-    background: var(--coral);
-    color: #2A0A11;
-    box-shadow: 0 8px 24px rgba(255,126,148,0.30);
-  }
-  .btn-coral:hover {
-    transform: translateY(-2px);
-    background: var(--coral-soft);
-    box-shadow: 0 12px 32px rgba(255,126,148,0.40);
-  }
-  .btn-ghost {
-    background: transparent;
-    color: var(--cream);
-    border-color: rgba(245,239,230,0.25);
-  }
-  .btn-ghost:hover {
-    border-color: var(--coral);
-    color: var(--coral-soft);
-  }
-
-  /* ───────── Hero cover stack ───────── */
-  @keyframes float-front {
-    0%,100% { transform: rotate(-3deg) translateY(0); }
-    50%     { transform: rotate(-3deg) translateY(-6px); }
-  }
-  @keyframes float-left {
-    0%,100% { transform: rotate(-12deg) translate(-130px, 20px); }
-    50%     { transform: rotate(-12deg) translate(-130px, 14px); }
-  }
-  @keyframes float-right {
-    0%,100% { transform: rotate(8deg) translate(140px, 30px); }
-    50%     { transform: rotate(8deg) translate(140px, 24px); }
-  }
-
-  .cover-stack {
-    position: relative;
-    height: 540px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-  @media (max-width: 900px) { .cover-stack { height: 460px; } }
-  @media (max-width: 520px) { .cover-stack { height: 380px; } }
-
-  .cover-stack::before {
-    content: "";
-    position: absolute;
-    inset: 10% 10%;
-    background: radial-gradient(circle, rgba(232,183,86,0.25), transparent 65%);
-    filter: blur(20px);
-    z-index: 0;
-  }
-
-  .cover-stack .cover {
-    position: absolute;
-    border-radius: 6px;
-    overflow: hidden;
-    box-shadow: var(--shadow-lg);
-    transition: transform 0.4s ease;
-    background: #0F0820;
-    border: 1px solid rgba(255,255,255,0.06);
-    will-change: transform;
-  }
-  .cover-stack .cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
-
-  .cover-stack .c-front {
-    width: 280px; aspect-ratio: 2/3;
-    transform: rotate(-3deg);
-    z-index: 3;
-    animation: float-front 5s ease-in-out infinite;
-  }
-  .cover-stack .c-back-left {
-    width: 230px; aspect-ratio: 2/3;
-    transform: rotate(-12deg) translate(-130px, 20px);
-    z-index: 1;
-    opacity: 0.92;
-    animation: float-left 6s ease-in-out infinite;
-  }
-  .cover-stack .c-back-right {
-    width: 230px; aspect-ratio: 2/3;
-    transform: rotate(8deg) translate(140px, 30px);
-    z-index: 2;
-    opacity: 0.92;
-    animation: float-right 6.5s ease-in-out infinite;
-  }
-  @media (prefers-reduced-motion: reduce) {
-    .cover-stack .cover { animation: none !important; }
-  }
-  .cover-stack:hover .c-front,
-  .cover-stack:hover .c-back-left,
-  .cover-stack:hover .c-back-right { animation-play-state: paused; }
-  .cover-stack:hover .c-front { transform: rotate(-3deg) translateY(-12px) scale(1.02); }
-
-  .start-here-ribbon {
-    position: absolute;
-    top: 14px; left: -14px;
-    padding: 6px 14px 6px 18px;
-    background: var(--gold);
-    color: #2A1B0F;
-    font-family: "Inter", sans-serif;
-    font-size: 10px;
-    font-weight: 700;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    border-radius: 0 4px 4px 0;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
-    z-index: 4;
-  }
-  .start-here-ribbon::before {
-    content: "";
-    position: absolute;
-    bottom: -7px; left: 0;
-    border-top: 7px solid #8A6420;
-    border-left: 7px solid transparent;
-  }
-
-  @media (max-width: 520px) {
-    @keyframes float-left {
-      0%,100% { transform: rotate(-12deg) translate(-90px, 15px); }
-      50%     { transform: rotate(-12deg) translate(-90px, 9px); }
-    }
-    @keyframes float-right {
-      0%,100% { transform: rotate(8deg) translate(95px, 22px); }
-      50%     { transform: rotate(8deg) translate(95px, 16px); }
-    }
-    .cover-stack .c-front { width: 210px; }
-    .cover-stack .c-back-left { width: 170px; }
-    .cover-stack .c-back-right { width: 170px; }
-  }
-
-  html { overflow-x: clip; }
-
-  /* ───────── Section heading ───────── */
-  section { padding: 80px 0; position: relative; }
-
-  .section-head {
-    margin-bottom: 32px;
-    display: flex; align-items: baseline; gap: 18px; flex-wrap: wrap;
-  }
-  .section-head .number {
-    font-family: "Caveat", cursive;
-    color: var(--gold);
-    font-size: 24px;
-  }
-  .section-head h2 {
-    font-family: "Fraunces", serif;
-    font-weight: 500;
-    font-size: clamp(36px, 5vw, 56px);
-    line-height: 1.05;
-    margin: 0;
-    letter-spacing: -0.015em;
-    color: var(--cream);
-  }
-  .section-head h2 em {
-    font-style: italic;
-    color: var(--coral);
-  }
-
-  /* ───────── Start-here banner ───────── */
-  .start-here-banner {
-    display: inline-flex; align-items: center; gap: 14px;
-    padding: 10px 22px 10px 12px;
-    margin-bottom: 36px;
-    background: rgba(255,126,148,0.10);
-    border: 1px solid rgba(255,126,148,0.30);
-    border-radius: 999px;
-    color: var(--cream);
-    font-size: 14px;
-    transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
-  }
-  .start-here-banner:hover {
-    background: rgba(255,126,148,0.18);
-    border-color: var(--coral);
-    transform: translateY(-2px);
-  }
-  .start-here-banner .thumb {
-    width: 44px;
-    aspect-ratio: 2/3;
-    border-radius: 4px;
-    overflow: hidden;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
-    flex-shrink: 0;
-  }
-  .start-here-banner .thumb img { width: 100%; height: 100%; object-fit: cover; }
-  .start-here-banner strong {
-    font-family: "Caveat", cursive;
-    color: var(--coral);
-    font-weight: 600;
-    font-size: 18px;
-    margin-right: 4px;
-  }
-  .start-here-banner .arrow { color: var(--gold); margin-left: 6px; }
-
-  /* ───────── Series cards ───────── */
-  .series-grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 40px;
-  }
-
-  .series-card {
-    background: linear-gradient(160deg, var(--surface) 0%, var(--surface-2) 100%);
-    border: 1px solid var(--line);
-    border-radius: 18px;
-    overflow: hidden;
-    box-shadow: var(--shadow);
-    display: grid;
-    grid-template-columns: minmax(240px, 360px) 1fr;
-    gap: 50px;
-    align-items: center;
-    padding: 50px;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-  }
-  .series-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 30px 70px rgba(0,0,0,0.55);
-  }
-  @media (max-width: 820px) {
-    .series-card { grid-template-columns: 1fr; padding: 32px; gap: 28px; }
-    .series-card .hero-cover { width: 100%; max-width: 280px; margin: 0 auto; }
-  }
-
-  .series-card .hero-cover {
-    aspect-ratio: 2/3;
-    border-radius: 8px;
-    overflow: hidden;
-    box-shadow: var(--shadow-lg);
-    position: relative;
-    background: #0F0820;
-    transform: rotate(-1.5deg);
-    transition: transform 0.4s ease;
-  }
-  .series-card:hover .hero-cover { transform: rotate(0deg) scale(1.02); }
-  .series-card .hero-cover img { width: 100%; height: 100%; object-fit: cover; }
-  .series-card .hero-cover .badge {
-    position: absolute; top: 14px; right: 14px;
-    padding: 6px 11px;
-    border-radius: 999px;
-    background: rgba(22, 12, 36, 0.85);
-    backdrop-filter: blur(6px);
-    border: 1px solid rgba(232,183,86,0.4);
-    color: var(--gold);
-    font-size: 10px;
-    font-weight: 600;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-  }
-  @media (max-width: 820px) {
-      .series-card .hero-cover .badge { top: 10px; right: 10px; padding: 5px 9px; font-size: 9px; letter-spacing: 0.08em; white-space: nowrap; max-width: calc(100% - 20px); overflow: hidden; text-overflow: ellipsis; }
-  }
-
-  .series-card h3 {
-    font-family: "Fraunces", serif;
-    font-weight: 600;
-    font-size: clamp(28px, 4vw, 40px);
-    line-height: 1.05;
-    margin: 0 0 6px;
-    color: var(--cream);
-    letter-spacing: -0.015em;
-  }
-  .series-card .subtitle {
-    font-family: "Caveat", cursive;
-    font-size: 22px;
-    color: var(--coral);
-    margin-bottom: 18px;
-  }
-  .series-card .ku-badge {
-    display: inline-flex; align-items: center; gap: 8px;
-    padding: 5px 12px;
-    background: rgba(232,183,86,0.10);
-    border: 1px solid rgba(232,183,86,0.45);
-    border-radius: 999px;
-    color: var(--gold-soft);
-    font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 0.10em;
-    text-transform: uppercase;
-    margin-bottom: 18px;
-  }
-  .series-card .ku-badge::before {
-    content: "KU"; padding: 1px 5px;
-    background: var(--gold); color: #2A1B0F;
-    border-radius: 3px; font-weight: 800; font-size: 10px;
-  }
-
-  .series-card p {
-    color: rgba(245,239,230,0.85);
-    font-size: 16px;
-    margin: 0 0 22px;
-    line-height: 1.7;
-  }
-  .series-card .meta {
-    display: flex; gap: 8px; flex-wrap: wrap;
-    margin-bottom: 24px;
-    font-size: 11px;
-    text-transform: uppercase;
-    letter-spacing: 0.10em;
-  }
-  .series-card .meta span {
-    padding: 5px 11px;
-    background: rgba(255,126,148,0.08);
-    border: 1px solid rgba(255,126,148,0.24);
-    border-radius: 4px;
-    color: rgba(245,239,230,0.78);
-  }
-
-  .series-card .actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
-  .series-card .also-link {
-    color: var(--muted);
-    font-size: 13px;
-    border-bottom: 1px dotted rgba(177,162,204,0.4);
-    padding-bottom: 1px;
-    margin-left: 4px;
-    transition: color 0.2s ease, border-color 0.2s ease;
-  }
-  .series-card .also-link:hover {
-    color: var(--coral);
-    border-color: var(--coral);
-  }
-
-  .series-card .more-row {
-    margin-top: 24px;
-    display: flex; align-items: center; gap: 12px;
-    flex-wrap: wrap;
-  }
-  .series-card .more-row .label {
-    font-family: "Caveat", cursive;
-    font-size: 18px;
-    color: var(--gold);
-    margin-right: 4px;
-  }
-  .series-card .more-row a.thumb {
-    width: 56px;
-    aspect-ratio: 2/3;
-    border-radius: 4px;
-    overflow: hidden;
-    border: 1px solid rgba(255,255,255,0.08);
-    transition: transform 0.2s ease, border-color 0.2s ease;
-    box-shadow: 0 6px 16px rgba(0,0,0,0.4);
-  }
-  .series-card .more-row a.thumb:hover {
-    transform: translateY(-3px);
-    border-color: var(--gold);
-  }
-  .series-card .more-row a.thumb img { width: 100%; height: 100%; object-fit: cover; }
-
-  .cross-link {
-    margin: 24px 0 0;
-    padding-top: 18px;
-    border-top: 1px dashed var(--line);
-    font-size: 14px;
-    color: var(--muted);
-    font-style: italic;
-  }
-  .cross-link a {
-    color: var(--gold);
-    border-bottom: 1px solid rgba(232,183,86,0.4);
-    padding-bottom: 1px;
-  }
-  .cross-link a:hover { color: var(--gold-soft); border-color: var(--gold-soft); }
-
-  /* ───────── About ───────── */
-  .about-grid {
-    display: grid;
-    grid-template-columns: 1fr 1.4fr;
-    gap: 60px;
-    align-items: center;
-  }
-  @media (max-width: 900px) {
-    .about-grid { grid-template-columns: 1fr; gap: 40px; }
-  }
-
-  .about-portrait {
-    aspect-ratio: 4 / 5;
-    border-radius: var(--radius);
-    overflow: hidden;
-    border: 1px solid rgba(232,183,86,0.18);
-    box-shadow: var(--shadow);
-    background: linear-gradient(160deg, #2A1F4A 0%, #160C24 100%);
-    position: relative;
-  }
-  .about-portrait img {
-    width: 100%; height: 100%;
-    object-fit: cover;
-    object-position: 50% 32%;
-    transition: transform 0.6s ease;
-  }
-  .about-portrait:hover img { transform: scale(1.03); }
-  .about-portrait::after {
-    content: "";
-    position: absolute; inset: 0;
-    box-shadow: inset 0 0 90px rgba(22,12,36,0.55);
-    pointer-events: none;
-  }
-
-  .about p {
-    font-size: 17px;
-    line-height: 1.75;
-    margin: 0 0 18px;
-    color: rgba(245,239,230,0.88);
-  }
-  .about p.lead {
-    font-family: "Fraunces", serif;
-    font-size: 22px;
-    font-style: italic;
-    line-height: 1.5;
-    color: var(--cream);
-    margin-bottom: 24px;
-  }
-
-  /* ───────── Patreon block ───────── */
-  .patreon-block {
-    margin: 0;
-    padding: 64px 50px;
-    border-radius: 22px;
-    background: linear-gradient(135deg, #3A1A2E 0%, #4A1F3A 50%, #2D1240 100%);
-    border: 1px solid rgba(255,126,148,0.2);
-    position: relative;
-    overflow: hidden;
-    text-align: center;
-  }
-  .patreon-block::before {
-    content: "";
-    position: absolute; inset: 0;
-    background:
-      radial-gradient(500px 300px at 20% 0%, rgba(255,126,148,0.25), transparent 60%),
-      radial-gradient(500px 300px at 80% 100%, rgba(232,183,86,0.20), transparent 60%);
-    pointer-events: none;
-  }
-  .patreon-block > * { position: relative; }
-
-  .patreon-block .savagery-mark {
-    width: 130px;
-    margin: 0 auto 22px;
-    opacity: 0.96;
-  }
-  .patreon-block h2 {
-    font-family: "Fraunces", serif;
-    font-weight: 500;
-    font-size: clamp(32px, 5vw, 50px);
-    line-height: 1.1;
-    margin: 0 0 16px;
-    letter-spacing: -0.015em;
-  }
-  .patreon-block h2 em {
-    font-style: italic;
-    color: var(--coral-soft);
-  }
-  .patreon-block .lead-copy {
-    font-size: 17px;
-    color: rgba(245,239,230,0.85);
-    max-width: 580px;
-    margin: 0 auto 22px;
-    line-height: 1.6;
-  }
-  .patreon-perks {
-    list-style: none;
-    padding: 0;
-    margin: 0 auto 30px;
-    max-width: 460px;
-    display: grid; gap: 10px;
-    text-align: left;
-  }
-  .patreon-perks li {
-    padding: 11px 16px;
-    background: rgba(245,239,230,0.06);
-    border: 1px solid rgba(245,239,230,0.10);
-    border-radius: 8px;
-    color: var(--cream);
-    font-size: 15px;
-    display: flex; align-items: center; gap: 10px;
-  }
-  .patreon-perks li::before {
-    content: "✦";
-    color: var(--gold);
-    font-size: 14px;
-  }
-  .patreon-block .btn { padding: 16px 28px; font-size: 13px; }
-  @media (max-width: 720px) {
-    .patreon-block { padding: 50px 28px; }
-  }
-
-  /* ───────── Newsletter block ───────── */
-  .newsletter-block {
-    position: relative;
-    border: 1px solid var(--line);
-    background: linear-gradient(135deg, rgba(232,183,86,0.06), rgba(255,126,148,0.05));
-    padding: 56px 40px;
-    text-align: center;
-    overflow: hidden;
-  }
-  .newsletter-block::before {
-    content: "";
-    position: absolute; inset: 0;
-    background:
-      radial-gradient(circle at 20% 30%, rgba(232,183,86,0.10), transparent 50%),
-      radial-gradient(circle at 80% 70%, rgba(255,126,148,0.10), transparent 50%);
-    pointer-events: none;
-  }
-  .newsletter-block > * { position: relative; }
-  .newsletter-eyebrow {
-    font-family: "Caveat", cursive;
-    color: var(--gold);
-    font-size: 22px;
-    margin-bottom: 8px;
-  }
-  .newsletter-block h2 {
-    font-family: "Fraunces", serif;
-    font-weight: 500;
-    font-size: clamp(28px, 4vw, 40px);
-    line-height: 1.12;
-    margin: 0 0 14px;
-    color: var(--ivory);
-  }
-  .newsletter-block h2 em {
-    font-style: italic;
-    color: var(--gold);
-  }
-  .newsletter-block .lead-copy {
-    max-width: 620px;
-    margin: 0 auto 28px;
-    color: rgba(245,239,225,0.78);
-    font-size: 15px;
-    line-height: 1.6;
-  }
-  .newsletter-form {
-    display: flex;
-    gap: 10px;
-    max-width: 460px;
-    margin: 0 auto;
-    flex-wrap: wrap;
-    justify-content: center;
-  }
-  .newsletter-form input[type="email"] {
-    flex: 1 1 220px;
-    padding: 16px 18px;
-    border: 1px solid rgba(245,239,225,0.20);
-    background: rgba(0,0,0,0.30);
-    color: var(--ivory);
-    font-family: "Inter", sans-serif;
-    font-size: 14px;
-    border-radius: 0;
-    outline: none;
-    transition: border-color 0.2s ease;
-  }
-  .newsletter-form input[type="email"]:focus {
-    border-color: var(--gold);
-  }
-  .newsletter-form input[type="email"]::placeholder {
-    color: rgba(245,239,225,0.40);
-  }
-  .newsletter-form button {
-    padding: 16px 26px;
-    font-family: "Inter", sans-serif;
-    font-size: 13px;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    font-weight: 600;
-    background: var(--gold);
-    color: var(--midnight);
-    border: 1px solid var(--gold);
-    cursor: pointer;
-    transition: transform 0.15s ease, background 0.15s ease;
-  }
-  .newsletter-form button:hover {
-    transform: translateY(-1px);
-    background: #f3c265;
-  }
-  .newsletter-perks {
-    list-style: none;
-    padding: 0;
-    margin: 22px 0 0;
-    display: flex;
-    gap: 22px;
-    justify-content: center;
-    flex-wrap: wrap;
-    font-family: "Inter", sans-serif;
-    font-size: 12px;
-    color: rgba(245,239,225,0.55);
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-  }
-  .newsletter-perks li::before {
-    content: "✦ ";
-    color: var(--gold);
-    margin-right: 4px;
-  }
-  .newsletter-confirm {
-    margin-top: 18px;
-    color: var(--gold);
-    font-family: "Caveat", cursive;
-    font-size: 22px;
-    display: none;
-  }
-  .newsletter-confirm.show { display: block; }
-  @media (max-width: 720px) {
-    .newsletter-block { padding: 44px 24px; }
-    .newsletter-perks { gap: 14px; font-size: 11px; }
-  }
-
-  /* ───────── Footer ───────── */
-  footer.site {
-    border-top: 1px solid var(--line);
-    padding: 70px 0 36px;
-    margin-top: 40px;
-    background: rgba(0,0,0,0.20);
-  }
-  .footer-grid {
-    display: grid;
-    grid-template-columns: 1.3fr 1fr 1fr;
-    gap: 40px;
-    margin-bottom: 50px;
-  }
-  @media (max-width: 760px) {
-    .footer-grid { grid-template-columns: 1fr; gap: 32px; }
-  }
-  footer .col h3 {
-    font-family: "Inter", sans-serif;
-    font-size: 11px;
-    text-transform: uppercase;
-    letter-spacing: 0.14em;
-    color: var(--gold);
-    margin: 0 0 16px;
-    font-weight: 600;
-  }
-  footer .col a {
-    display: block;
-    color: var(--muted);
-    font-size: 14px;
-    padding: 6px 0;
-    transition: color 0.2s ease;
-  }
-  footer .col a:hover { color: var(--coral); }
-  footer .col .note {
-    color: rgba(177,162,204,0.6);
-    font-size: 13px;
-    padding: 6px 0;
-    font-style: italic;
-  }
-
-  .footer-brand {
-    font-family: "Fraunces", serif;
-    font-size: 22px;
-    color: var(--cream);
-    margin-bottom: 12px;
-  }
-  .footer-brand-note {
-    color: var(--muted);
-    font-size: 14px;
-    line-height: 1.6;
-    max-width: 320px;
-    margin-bottom: 18px;
-  }
-  .footer-signature {
-    font-family: "Caveat", cursive;
-    font-size: 20px;
-    color: var(--gold);
-    margin: 0;
-    line-height: 1.3;
-  }
-  .footer-bottom {
-    border-top: 1px solid var(--line);
-    padding-top: 22px;
-    color: var(--muted);
-    font-size: 12px;
-    letter-spacing: 0.04em;
-    text-align: center;
-  }
-
-  /* ───────── harem-lit.com callout ───────── */
-  .hl-callout {
-    position: relative;
-    display: grid;
-    grid-template-columns: 1fr auto;
-    align-items: center;
-    gap: 32px;
-    padding: 36px 44px;
-    border: 1px solid rgba(255,126,148,0.30);
-    background:
-      radial-gradient(circle at 0% 50%, rgba(255,126,148,0.14), transparent 55%),
-      radial-gradient(circle at 100% 50%, rgba(232,183,86,0.10), transparent 60%),
-      rgba(22, 12, 36, 0.55);
-    overflow: hidden;
-  }
-  .hl-callout::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(90deg, transparent 0%, rgba(255,126,148,0.05) 50%, transparent 100%);
-    pointer-events: none;
-  }
-  .hl-callout > * { position: relative; }
-  .hl-callout .eyebrow {
-    font-family: "Caveat", cursive;
-    color: var(--coral);
-    font-size: 22px;
-    margin: 0 0 4px;
-  }
-  .hl-callout h3 {
-    font-family: "Fraunces", serif;
-    font-weight: 500;
-    font-size: clamp(22px, 3vw, 30px);
-    line-height: 1.15;
-    margin: 0 0 10px;
-    color: var(--ivory);
-    letter-spacing: -0.01em;
-  }
-  .hl-callout h3 em { font-style: italic; color: var(--coral-soft); }
-  .hl-callout p {
-    margin: 0;
-    color: rgba(245,239,225,0.78);
-    font-size: 15px;
-    line-height: 1.55;
-    max-width: 600px;
-  }
-  .hl-callout .btn-coral {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    padding: 16px 28px;
-    background: var(--coral);
-    color: var(--midnight);
-    font-family: "Inter", sans-serif;
-    font-size: 13px;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    font-weight: 600;
-    border: 1px solid var(--coral);
-    text-decoration: none;
-    transition: transform 0.15s ease, background 0.15s ease;
-    white-space: nowrap;
-  }
-  .hl-callout .btn-coral:hover {
-    background: var(--coral-soft);
-    transform: translateY(-1px);
-  }
-  @media (max-width: 720px) {
-    .hl-callout { grid-template-columns: 1fr; padding: 28px 24px; text-align: left; }
-    .hl-callout .btn-coral { justify-self: start; }
-  }
-
-  /* Reader Praise / Social Proof */
-  .praise {
-    background: linear-gradient(180deg, rgba(232,183,86,0.04), transparent);
-    border-top: 1px solid var(--line);
-    border-bottom: 1px solid var(--line);
-    padding: 48px 0;
-  }
-  .praise-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 28px;
-  }
-  @media (max-width: 860px) {
-    .praise-grid { grid-template-columns: 1fr; gap: 22px; }
-  }
-  .praise-card {
-    background: rgba(22,12,36,0.6);
-    border: 1px solid var(--line);
-    border-radius: 12px;
-    padding: 22px 24px;
-    font-size: 15px;
-    line-height: 1.55;
-    color: rgba(245,239,230,0.9);
-  }
-  .praise-card .quote {
-    font-family: "Fraunces", serif;
-    font-style: italic;
-    color: var(--cream);
-    margin-bottom: 12px;
-  }
-  .praise-card .attr {
-    font-size: 12px;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: var(--gold);
-  }
-
-  /* Reveal */
-  .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.8s ease, transform 0.8s ease; }
-  .reveal.in { opacity: 1; transform: none; }
-  .no-js .reveal { opacity: 1 !important; transform: none !important; }
-  .skip { position: absolute; left: 12px; top: -60px; z-index: 200; background: var(--gold, #e8b756); color: #160C24; font-weight: 700; padding: 10px 16px; border-radius: 4px; text-decoration: none; transition: top .15s; }
-  .skip:focus { top: 12px; outline: 2px solid #fff; outline-offset: 2px; }
-  a:focus-visible, button:focus-visible { outline: 2px solid var(--gold, #e8b756); outline-offset: 3px; border-radius: 3px; }
-  img { height: auto; }
-  @media (prefers-reduced-motion: reduce) {
-    .reveal { opacity: 1; transform: none; transition: none; }
-  }
-
-  /* ───────── Launch banner ───────── */
-  .launch-banner {
-    display: block;
-    background: linear-gradient(90deg, rgba(255,126,148,0.16) 0%, rgba(232,183,86,0.16) 100%);
-    border-bottom: 1px solid rgba(232,183,86,0.30);
-    border-top: 1px solid rgba(255,126,148,0.20);
-    position: relative;
-    overflow: hidden;
-    transition: background 0.2s ease;
-  }
-  .launch-banner:hover {
-    background: linear-gradient(90deg, rgba(255,126,148,0.26) 0%, rgba(232,183,86,0.26) 100%);
-  }
-  .launch-banner::before {
-    content: "";
-    position: absolute; inset: 0;
-    background: radial-gradient(500px 80px at 50% 50%, rgba(255,126,148,0.16), transparent 70%);
-    pointer-events: none;
-  }
-  .launch-row {
-    display: flex; align-items: center; gap: 18px;
-    padding: 14px 0;
-    position: relative;
-  }
-  .launch-thumb {
-    width: 44px;
-    aspect-ratio: 2/3;
-    border-radius: 4px;
-    overflow: hidden;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
-    flex-shrink: 0;
-  }
-  .launch-thumb img { width: 100%; height: 100%; object-fit: cover; }
-  .launch-text {
-    flex: 1;
-    display: flex; flex-direction: column;
-    gap: 2px;
-    min-width: 0;
-  }
-  .launch-tag {
-    font-family: "Inter", sans-serif;
-    font-size: 10px;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    font-weight: 700;
-    color: var(--coral);
-  }
-  .launch-title {
-    font-family: "Inter", sans-serif;
-    font-size: 14px;
-    color: var(--cream);
-    line-height: 1.3;
-  }
-  .launch-title em {
-    font-family: "Fraunces", serif;
-    font-style: italic;
-    font-weight: 600;
-    color: var(--gold-soft);
-    font-size: 17px;
-    margin-right: 4px;
-  }
-  .launch-arrow {
-    font-family: "Inter", sans-serif;
-    font-size: 12px;
-    font-weight: 600;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: var(--gold);
-    flex-shrink: 0;
-    transition: color 0.2s ease;
-  }
-  .launch-banner:hover .launch-arrow { color: var(--gold-soft); }
-  @media (max-width: 600px) {
-    .launch-arrow { display: none; }
-    .launch-title { font-size: 13px; }
-    .launch-title em { font-size: 15px; }
-  }
-
-  /* Badges on more-row thumbnails */
-  .series-card .more-row a.thumb { position: relative; }
-  .series-card .more-row a.thumb.is-new::after {
-    position: absolute;
-    top: -7px; right: -10px;
-    color: #2A0A11;
-    font-size: 9px;
-    font-weight: 800;
-    letter-spacing: 0.08em;
-    padding: 3px 6px;
-    border-radius: 999px;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.4), 0 0 0 2px rgba(22,12,36,0.85);
-    transform: rotate(10deg);
-    z-index: 2;
-    pointer-events: none;
-    content: "NEW";
-    background: var(--coral);
-  }
-
-</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<!-- ════════════ NAV ════════════ -->
+<!-- ════════════ COMPACT STICKY HEADER ════════════ -->
 <nav class="site" aria-label="Primary">
   <div class="container row">
     <a class="brand" href="#top" aria-label="Alex Savage — home">
-      <span class="mark"><img src="assets/alex-savage-mark.svg" alt="" width="44" height="44" /></span>
+      <span class="mark"><img src="assets/alex-savage-mark.svg" alt="" width="34" height="34" /></span>
       <span>Alex&nbsp;Savage</span>
     </a>
     <div class="links">
-      <a href="#books">Books</a>
-      <a href="reading-order.html" style="color: var(--gold);">Reading Order</a>
-      <a href="https://dl.bookfunnel.com/vhv0c6fvo0" target="_blank" rel="noopener" style="color: var(--gold);">Free Book</a>
-      <a href="#about">About</a>
+      <a href="#matcher">Start Here</a>
+      <a href="#series-grid">Series</a>
+      <a href="reading-order.html">Reading Order</a>
+      <a class="nav-accent" href="https://dl.bookfunnel.com/vhv0c6fvo0" target="_blank" rel="noopener">Free Book</a>
       <a href="patreon.html">Patreon</a>
     </div>
-    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">☰</button>
   </div>
-  <!-- Mobile menu -->
   <div class="mobile-menu" id="mobile-menu">
-    <a href="#books">Books</a>
-      <a href="reading-order.html" style="color: var(--gold);">Reading Order</a>
-    <a href="https://dl.bookfunnel.com/vhv0c6fvo0" target="_blank" rel="noopener" style="color: var(--gold);">Free Book</a>
-    <a href="#about">About</a>
+    <a href="#matcher">Start Here</a>
+    <a href="#series-grid">Series</a>
+    <a href="reading-order.html">Reading Order</a>
+    <a class="nav-accent" href="https://dl.bookfunnel.com/vhv0c6fvo0" target="_blank" rel="noopener">Free Book</a>
     <a href="patreon.html">Patreon</a>
   </div>
 </nav>
-<main id="main">
 
-<!-- ════════════ LAUNCH BANNER ════════════ -->
-<a class="launch-banner" href="spacecats-are-easy.html" style="background: linear-gradient(90deg, rgba(30,111,127,0.38) 0%, rgba(63,179,196,0.16) 100%); border-bottom-color: rgba(63,179,196,0.36); border-top-color: rgba(30,111,127,0.32);">
-  <div class="container launch-row">
-    <span class="launch-thumb">
-      <picture><source srcset="assets/covers/sc1-200.webp" type="image/webp"><img src="assets/covers/sc1.jpg" alt="Spacecats Are Easy cover" loading="lazy" fetchpriority="low" decoding="async" width="800" height="1280" /></picture>
+<!-- ════════════ QUIET RELEASE STRIP ════════════ -->
+<a class="release-strip" href="spacecats-are-easy.html">
+  <div class="container release-strip-row">
+    <span class="release-strip-text">
+      <span class="release-strip-tag">New Series · Book 1 Out Now</span>
+      <span><strong>Spacecats Are Easy</strong> — Book 2 is out December 4</span>
     </span>
-    <span class="launch-text">
-      <span class="launch-tag" style="color:#7FD3DE;">★ New series · Book 1 out now</span>
-      <span class="launch-title"><em style="color:#7FD3DE;">Spacecats Are Easy</em> — Book 2 is out December 4</span>
-    </span>
-    <span class="launch-arrow" style="color:#7FD3DE;">Read it now →</span>
+    <span class="release-strip-cta">Series Details →</span>
   </div>
 </a>
 
-<!-- ════════════ HERO ════════════ -->
+<main id="main">
+
+<!-- ════════════ HERO (ABOVE THE FOLD) ════════════ -->
 <header class="hero" id="top">
-  <div class="container grid">
+  <div class="container hero-grid">
     <div class="hero-copy">
-      <h1 class="name">Alex Savage<span class="sr-only">. Action haremlit author of Ravenwick Academy, The WarMage of Arkley, The Hambledon Free Company, Monster Girl Sheriff, Bourbon &amp; Brimstone, Spacecats Are Easy and Dark Age Academy.</span></h1>
-      <p class="kicker">— action haremlit, with a sense of humor —</p>
-      <p class="tagline">Seven overpowered men. Seven worlds closing in. And the women who won&rsquo;t let any of them disappear quietly.</p>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="https://dl.bookfunnel.com/vhv0c6fvo0" target="_blank" rel="noopener">Get a free book →</a>
-        <a class="btn btn-ghost" href="https://links.alexsavageauthor.com/ua1" target="_blank" rel="noopener">Or start with Book 1 on Amazon →</a>
+      <p class="hero-eyebrow">Action Haremlit, With a Sense of Humor</p>
+      <h1 class="hero-title">Alex Savage<span class="sr-only">. Action haremlit author of Ravenwick Academy, The WarMage of Arkley, The Hambledon Free Company, Monster Girl Sheriff, Bourbon &amp; Brimstone, Spacecats Are Easy and Dark Age Academy.</span></h1>
+      <p class="hero-tagline">Seven overpowered men. Seven worlds closing in. And the women who won&rsquo;t let any of them disappear quietly.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="https://links.alexsavageauthor.com/ua1" target="_blank" rel="noopener">Start Book 1 on Amazon →</a>
+        <a class="btn btn-brass" href="https://dl.bookfunnel.com/vhv0c6fvo0" target="_blank" rel="noopener">Get the Free Book →</a>
       </div>
+      <p class="hero-meta">7 Series · Kindle Unlimited · Audiobooks on Audible</p>
     </div>
 
-    <div class="cover-stack" aria-hidden="false">
-      <a class="cover c-back-left" href="https://links.alexsavageauthor.com/ua2" target="_blank" rel="noopener" aria-label="Undercover Archmage Book 2">
-        <picture><source srcset="assets/covers/ua2-400.webp 400w, assets/covers/ua2-600.webp 600w" sizes="(max-width: 600px) 40vw, 240px" type="image/webp"><img fetchpriority="low" src="assets/covers/ua2.jpg" alt="Undercover Archmage Book 2" loading="lazy" decoding="async" width="1000" height="1414" /></picture>
+    <aside class="hero-featured" aria-label="Featured starting book">
+      <span class="hero-featured-label">Start Here · Book 1 of 5 · Complete</span>
+      <a class="hero-cover-link" href="https://links.alexsavageauthor.com/ua1" target="_blank" rel="noopener" aria-label="Undercover Archmage Book 1 on Amazon">
+        <picture>
+          <source srcset="assets/covers/ua1-400.webp 400w, assets/covers/ua1-600.webp 600w" sizes="(max-width: 860px) 260px, 300px" type="image/webp" />
+          <img class="book-cover" src="assets/covers/ua1.jpg" alt="Undercover Archmage Book 1 — magic academy haremlit novel by Alex Savage" loading="eager" fetchpriority="high" decoding="async" width="354" height="500" />
+        </picture>
       </a>
-      <a class="cover c-back-right" href="https://links.alexsavageauthor.com/ua3" target="_blank" rel="noopener" aria-label="Undercover Archmage Book 3">
-        <picture><source srcset="assets/covers/ua3-400.webp 400w, assets/covers/ua3-600.webp 600w" sizes="(max-width: 600px) 40vw, 240px" type="image/webp"><img fetchpriority="low" src="assets/covers/ua3.jpg" alt="Undercover Archmage Book 3" loading="lazy" decoding="async" width="1000" height="1414" /></picture>
-      </a>
-      <a class="cover c-front" href="https://links.alexsavageauthor.com/ua1" target="_blank" rel="noopener" aria-label="Undercover Archmage Book 1 — start here">
-        <span class="start-here-ribbon">Start Here</span>
-        <picture><source srcset="assets/covers/ua1-400.webp 400w, assets/covers/ua1-600.webp 600w" sizes="(max-width: 600px) 60vw, 320px" type="image/webp"><img src="assets/covers/ua1.jpg" alt="Undercover Archmage Book 1 — magic academy haremlit novel by Alex Savage" loading="eager" fetchpriority="high" decoding="async" width="354" height="500" /></picture>
-      </a>
-    </div>
+      <div class="hero-featured-caption">
+        <span class="hero-featured-title">Undercover Archmage</span>
+        <span class="hero-featured-sub">Ravenwick Academy</span>
+      </div>
+    </aside>
   </div>
 </header>
 
-<!-- ════════════ SERIES ════════════ -->
-<section id="books">
+<!-- ════════════ PICK YOUR POISON SERIES MATCHER ════════════ -->
+<section class="site-section" id="matcher" aria-labelledby="matcher-heading">
   <div class="container">
-    <div class="section-head reveal">
-      <span class="number">01 —</span>
-      <h2>The <em>Series</em></h2>
+    <div class="section-header">
+      <span class="section-index">01 // Pick Your Poison</span>
+      <h2 class="section-title" id="matcher-heading">Choose Your Starting Point</h2>
+      <p class="section-lead">Seven series, one rule: start at Book&nbsp;1. The only question is which Book&nbsp;1 — so here&rsquo;s the honest pitch for each. Pick one and the series page has the order.</p>
     </div>
 
-    <!-- Chirurgeon 3 (out since 30 Oct) -->
-    <a class="start-here-banner reveal" href="chirurgeon-3.html" style="background: rgba(139,46,60,0.16); border-color: rgba(196,78,96,0.42);">
-      <span class="thumb"><picture><source srcset="assets/covers/chir3-200.webp" type="image/webp"><img src="assets/covers/chir3.jpg" alt="Chirurgeon 3 cover" loading="lazy" decoding="async" width="800" height="1200" /></picture></span>
-      <span><strong style="color:#D6707F;">Out now:</strong> <em>Chirurgeon 3</em> — the devil that got out of Edgbaston is still walking free <span class="arrow">→</span></span>
-    </a>
-
-    <div class="series-grid">
-
-      <!-- ─── Spacecats Are Easy ─── -->
-      <style>
-        #series-spacecats-are-easy .badge { background: #1E6F7F; color: #F5EFE6; top: auto; bottom: 18%; }
-        #series-spacecats-are-easy .preorder-pill { display: inline-flex; align-items: center; gap: 7px; font-family: "Inter", sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #7FD3DE; border: 1px solid rgba(63,179,196,0.45); border-radius: 999px; padding: 5px 14px; margin-bottom: 4px; }
-        #series-spacecats-are-easy .preorder-pill::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #3FB3C4; box-shadow: 0 0 8px rgba(63,179,196,0.8); }
-        #series-spacecats-are-easy .btn-series { background: #3FB3C4; color: #06191D; box-shadow: 0 8px 24px rgba(63,179,196,0.30); }
-        #series-spacecats-are-easy .btn-series:hover { transform: translateY(-2px); background: #7FD3DE; box-shadow: 0 12px 32px rgba(63,179,196,0.42); }
-        #series-spacecats-are-easy .also-link:hover { color: #3FB3C4; }
-        #series-spacecats-are-easy .hero-cover { aspect-ratio: 5/8; }
-      </style>
-      <article class="series-card reveal" id="series-spacecats-are-easy">
-        <div class="hero-cover">
-          <span class="badge">Book 1 · Out now</span>
-          <picture><source srcset="assets/covers/sc1-400.webp 400w, assets/covers/sc1-600.webp 600w" sizes="(max-width: 600px) 36vw, 320px" type="image/webp"><img src="assets/covers/sc1.jpg" alt="Spacecats Are Easy cover — Book 1, a catgirl space harem LitRPG by Alex Savage" loading="lazy" decoding="async" width="800" height="1280" /></picture>
-        </div>
-        <div>
-          <h3>Spacecats Are Easy</h3>
-          <div class="subtitle">Book 1 of Spacecats Are Easy · A Catgirl Space Harem LitRPG Adventure</div>
-          <span class="preorder-pill">New series · Book 2 December 4</span>
-          <p>On a moonless night, Beau Lomax was fifty-five feet underwater on a Spanish treasure wreck that didn&rsquo;t belong to him when the seabed suddenly lit up bright blue and sucked him down.</p>
-          <p>When he popped back out, he was lying on a metal floor with a parrotfish stuck down his dive vest, and it was three thousand years later&hellip;</p>
-          <div class="meta">
-            <span>Catgirls in Space</span><span>Harem LitRPG</span><span>Isekai</span>
-          </div>
-          <div class="actions">
-            <a class="btn btn-series" href="https://links.alexsavageauthor.com/sc1" target="_blank" rel="noopener">Get Book 1 on Amazon</a>
-            <a class="also-link" href="spacecats-are-easy-1.html">Read more about Book 1 →</a>
-            <a class="also-link" href="spacecats-are-easy.html">Series page →</a>
-          </div>
-          <div class="more-row">
-            <span class="label">Also in this series:</span>
-            <a class="thumb is-new" href="spacecats-are-easy-2.html" aria-label="Spacecats Are Easy 2 — pre-order">
-              <picture><source srcset="assets/covers/sc2-200.webp 200w, assets/covers/sc2-400.webp 400w" sizes="54px" type="image/webp"><img src="assets/covers/sc2.jpg" alt="Spacecats Are Easy 2 — pre-order" loading="lazy" decoding="async" width="800" height="1280" /></picture>
-            </a>
-            <a class="also-link" href="spacecats-are-easy-2.html">Spacecats Are Easy 2 · <strong>pre-order, out December 4</strong> →</a>
-          </div>
-        </div>
-      </article>
-
-      <!-- ─── Stone Cold Archmage ─── -->
-      <style>
-        #series-dark-age-academy .badge { background: #4C6A88; color: #F5EFE6; top: auto; bottom: 18%; }
-        #series-dark-age-academy .preorder-pill { display: inline-flex; align-items: center; gap: 7px; font-family: "Inter", sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #B4CDE6; border: 1px solid rgba(134,169,204,0.45); border-radius: 999px; padding: 5px 14px; margin-bottom: 4px; }
-        #series-dark-age-academy .preorder-pill::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #86A9CC; box-shadow: 0 0 8px rgba(134,169,204,0.8); }
-        #series-dark-age-academy .btn-series { background: #86A9CC; color: #0C1622; box-shadow: 0 8px 24px rgba(134,169,204,0.30); }
-        #series-dark-age-academy .btn-series:hover { transform: translateY(-2px); background: #B4CDE6; box-shadow: 0 12px 32px rgba(134,169,204,0.42); }
-        #series-dark-age-academy .also-link:hover { color: #86A9CC; }
-        #series-dark-age-academy .hero-cover { aspect-ratio: 5/8; }
-      </style>
-      <article class="series-card reveal" id="series-dark-age-academy">
-        <div class="hero-cover">
-          <span class="badge">Book 1 · Out now</span>
-          <picture><source srcset="assets/covers/sca-400.webp 400w, assets/covers/sca-600.webp 600w" sizes="(max-width: 600px) 36vw, 320px" type="image/webp"><img src="assets/covers/sca.jpg" alt="Stone Cold Archmage cover — Dark Age Academy Book 1, a humorous men&rsquo;s magic academy fantasy by Alex Savage" loading="lazy" decoding="async" width="800" height="1280" /></picture>
-        </div>
-        <div>
-          <h3>Stone Cold Archmage</h3>
-          <div class="subtitle">Book 1 of Dark Age Academy · A Humorous Men&rsquo;s Magic Academy Fantasy</div>
-          <span class="preorder-pill">Out now · Kindle Unlimited</span>
-          <p>Every fall, some drunk kid climbs the statue in the Hollowmere quad and sticks a traffic cone on its head. This fall, though, the statue went and sneezed.</p>
-          <p>For more than fifteen hundred years, Madoc has stood on that plinth with the last syllable of a spell held in his mouth.</p>
-          <div class="meta">
-            <span>Magic Academy</span><span>Humorous Fantasy</span><span>Found Family</span>
-          </div>
-          <div class="actions">
-            <a class="btn btn-series" href="https://links.alexsavageauthor.com/sca" target="_blank" rel="noopener">Get it on Amazon</a>
-            <a class="also-link" href="stone-cold-archmage.html">Read more →</a>
-            
-          </div>
-        </div>
-      </article>
-
-      <!-- ─── Chirurgeon / The Hambledon Free Company ─── -->
-      <style>
-        #series-hambledon-free-company .badge { background: #8B2E3C; color: #F5EFE6; top: 12%; }  /* clear the author name */
-        #series-hambledon-free-company h3 { }
-        #series-hambledon-free-company .preorder-pill { display: inline-flex; align-items: center; gap: 7px; font-family: "Inter", sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #D6707F; border: 1px solid rgba(196,78,96,0.45); border-radius: 999px; padding: 5px 14px; margin-bottom: 4px; }
-        #series-hambledon-free-company .preorder-pill::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #C44E60; box-shadow: 0 0 8px rgba(196,78,96,0.8); }
-        #series-hambledon-free-company .btn-garnet { background: #C44E60; color: #FFFFFF; box-shadow: 0 8px 24px rgba(196,78,96,0.30); }
-        #series-hambledon-free-company .btn-garnet:hover { transform: translateY(-2px); background: #D6707F; box-shadow: 0 12px 32px rgba(196,78,96,0.42); }
-        #series-hambledon-free-company .also-link:hover { color: #C44E60; }
-        #series-hambledon-free-company .cross-link a { color: #C44E60; }
-        #series-hambledon-free-company .rc-release { font-size: 13px; color: var(--muted); align-self: center; }
-        #series-hambledon-free-company .rc-release strong { color: #D6707F; }
-      </style>
-      <article class="series-card reveal" id="series-hambledon-free-company">
-        <div class="hero-cover">
-          <span class="badge">Book 1</span>
-          <picture><source srcset="assets/covers/chir-400.webp 400w, assets/covers/chir-600.webp 600w" sizes="(max-width: 600px) 36vw, 320px" type="image/webp"><img src="assets/covers/chir.jpg" alt="Chirurgeon Book 1 cover — The Hambledon Free Company by Alex Savage" loading="lazy" decoding="async" width="666" height="1000" /></picture>
-        </div>
-        <div>
-          <h3>Chirurgeon</h3>
-          <div class="subtitle">Book 1 of The Hambledon Free Company · A Mercenary Progression Fantasy</div>
-          <span class="preorder-pill">Books 1 to 3 out now</span>
-          <p>One second I had my hands inside a dying man in a Pittsburgh trauma bay. The next, the patient was a woman, the wound was a halberd through the thigh and the bracer on my wrist told me the save had just leveled my Triage to two.</p>
-          <div class="meta">
-            <span>Isekai</span><span>Progression Fantasy</span><span>Grimdark Haremlit</span>
-          </div>
-          <div class="actions">
-            <a class="btn btn-garnet" href="https://links.alexsavageauthor.com/chir" target="_blank" rel="noopener">Buy on Amazon</a>
-            <a class="also-link" href="chirurgeon-1.html">Read more about Book 1 →</a>
-            <a class="also-link" href="the-hambledon-free-company.html">Series page →</a>
-          </div>
-          <div class="more-row">
-            <span class="label">Also in this series:</span>
-            <a class="thumb" href="chirurgeon-2.html" aria-label="Chirurgeon 2">
-              <picture><source srcset="assets/covers/chir2-200.webp 200w, assets/covers/chir2-400.webp 400w" sizes="54px" type="image/webp"><img src="assets/covers/chir2.jpg" alt="Chirurgeon 2 — out now" loading="lazy" decoding="async" width="799" height="1198" /></picture>
-            </a>
-            <a class="also-link" href="chirurgeon-2.html">Chirurgeon 2 →</a>
-            <a class="thumb is-new" href="chirurgeon-3.html" aria-label="Chirurgeon 3 — out now">
-              <picture><source srcset="assets/covers/chir3-200.webp 200w, assets/covers/chir3-400.webp 400w" sizes="54px" type="image/webp"><img src="assets/covers/chir3.jpg" alt="Chirurgeon 3 — out now" loading="lazy" decoding="async" width="800" height="1200" /></picture>
-            </a>
-            <a class="also-link" href="chirurgeon-3.html">Chirurgeon 3 · <strong>out now</strong> →</a>
-          </div>
-        </div>
-      </article>
-
-
-      <!-- ─── Bourbon & Brimstone (Books 1 and 2 out) ─── -->
-      <style>
-        #series-bourbon-brimstone .badge { background: #B8741F; color: #1C1206; }
-        #series-bourbon-brimstone .preorder-pill { display: inline-flex; align-items: center; gap: 7px; font-family: "Inter", sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #F3C77E; border: 1px solid rgba(224,154,60,0.45); border-radius: 999px; padding: 5px 14px; margin-bottom: 18px; }
-        #series-bourbon-brimstone .preorder-pill::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #E09A3C; box-shadow: 0 0 8px rgba(224,154,60,0.8); }
-        #series-bourbon-brimstone .btn-bourbon { background: #E09A3C; color: #1C1206; box-shadow: 0 8px 24px rgba(224,154,60,0.30); }
-        #series-bourbon-brimstone .btn-bourbon:hover { transform: translateY(-2px); background: #F3C77E; box-shadow: 0 12px 32px rgba(224,154,60,0.42); }
-        #series-bourbon-brimstone .also-link:hover { color: #E09A3C; }
-        #series-bourbon-brimstone .cross-link a { color: #E09A3C; }
-        #series-bourbon-brimstone .rc-release { font-size: 13px; color: var(--muted); align-self: center; }
-        #series-bourbon-brimstone .rc-release strong { color: #F3C77E; }
-      </style>
-      <article class="series-card reveal" id="series-bourbon-brimstone">
-        <div class="hero-cover">
-          <span class="badge">Book 1 · Out now</span>
-          <picture><source srcset="assets/covers/asw-400.webp 400w, assets/covers/asw-600.webp 600w" sizes="(max-width: 600px) 36vw, 320px" type="image/webp"><img src="assets/covers/asw.jpg" alt="Accidental Succubus Wrangler cover — Bourbon &amp; Brimstone Book 1, a monster girl harem comedy by Alex Savage" loading="lazy" decoding="async" width="799" height="1200" /></picture>
-        </div>
-        <div>
-          <h3>Accidental Succubus Wrangler</h3>
-          <div class="subtitle">Book 1 of Bourbon &amp; Brimstone · A Monster Girl Harem Comedy for Men</div>
-          <span class="preorder-pill">Books 1 and 2 out now</span>
-          <p><strong>Three succubi on the loose. Thirty-three days of freedom. One bartender.</strong></p>
-          <p>Leaf Pond (better not to ask) pours bourbon in a dive in Bardstown, Kentucky and spends time listening to people moan about the lives they&rsquo;d always meant to lead. His parents left him a name he hates and just enough cash to buy a roadside music bar on its uppers.</p>
-          <div class="meta">
-            <span>Monster Girl</span><span>Harem Comedy</span><span>Reverse Isekai</span>
-          </div>
-          <div class="actions">
-            <a class="btn btn-bourbon" href="https://links.alexsavageauthor.com/asw" target="_blank" rel="noopener">Get Book 1 on Amazon</a>
-            <a class="also-link" href="accidental-succubus-wrangler.html">Read more about Book 1 →</a>
-            <a class="also-link" href="bourbon-and-brimstone.html">Series page →</a>
-            <span class="rc-release">Book 2 <strong>out now</strong> · <a href="https://links.alexsavageauthor.com/asw2" target="_blank" rel="noopener" style="color:#F3C77E;">get it on Amazon</a></span>
-          </div>
-        </div>
-      </article>
-
-      <!-- ─── Undercover Archmage ─── -->
-      <article class="series-card reveal" id="series-undercover-archmage">
-        <div class="hero-cover">
-          <span class="badge">Book 1 of 5 · Complete</span>
-          <picture><source srcset="assets/covers/ua1-400.webp 400w, assets/covers/ua1-600.webp 600w" sizes="(max-width: 600px) 36vw, 320px" type="image/webp"><img src="assets/covers/ua1.jpg" alt="Undercover Archmage Book 1 cover — Alex Savage" loading="lazy" decoding="async" width="354" height="500" /></picture>
-        </div>
-        <div>
-          <h3>Undercover Archmage</h3>
-          <div class="subtitle">Book 1 of Ravenwick Academy</div>
-          <span class="ku-badge">Available on Kindle Unlimited</span>
-          <p>The students think he&rsquo;s a master Battle Mage. He&rsquo;s really just a master of the 9mm. They have fireballs. He has a Glock.</p>
-          <div class="meta">
-            <span>Black Ops</span><span>Magic Academy</span><span>Action Haremlit</span>
-          </div>
-          <div class="actions">
-            <a class="btn btn-primary" href="https://links.alexsavageauthor.com/ua1" target="_blank" rel="noopener">Start Book 1 on Amazon</a>
-            <a class="btn btn-coral" href="https://links.alexsavageauthor.com/ua1?format=audible" target="_blank" rel="noopener">Listen on Audible</a>
-            <a class="also-link" href="undercover-archmage.html">Read more about Book 1 →</a>
-            <a class="also-link" href="ravenwick-academy.html">Series page →</a>
-          </div>
-          <div class="more-row">
-            <span class="label">Also in this series:</span>
-            <a class="thumb" href="https://links.alexsavageauthor.com/ua2" target="_blank" rel="noopener" aria-label="Undercover Archmage Book 2">
-              <picture><source srcset="assets/covers/ua2-200.webp 200w, assets/covers/ua2-400.webp 400w" sizes="54px" type="image/webp"><img src="assets/covers/ua2.jpg" alt="Undercover Archmage Book 2" loading="lazy" decoding="async" width="1000" height="1414" /></picture>
-            </a>
-            <a class="thumb" href="https://links.alexsavageauthor.com/ua3" target="_blank" rel="noopener" aria-label="Undercover Archmage Book 3">
-              <picture><source srcset="assets/covers/ua3-200.webp 200w, assets/covers/ua3-400.webp 400w" sizes="54px" type="image/webp"><img src="assets/covers/ua3.jpg" alt="Undercover Archmage Book 3" loading="lazy" decoding="async" width="1000" height="1414" /></picture>
-            </a>
-            <a class="thumb" href="https://links.alexsavageauthor.com/ua4" target="_blank" rel="noopener" aria-label="Undercover Archmage Book 4">
-              <picture><source srcset="assets/covers/ua4-200.webp 200w, assets/covers/ua4-400.webp 400w" sizes="54px" type="image/webp"><img src="assets/covers/ua4.jpg" alt="Undercover Archmage Book 4" loading="lazy" decoding="async" width="832" height="1248" /></picture>
-            </a>
-            <a class="thumb is-new" href="https://links.alexsavageauthor.com/ua5" target="_blank" rel="noopener" aria-label="Undercover Archmage Book 5 — out now">
-              <picture><source srcset="assets/covers/ua5-200.webp 200w, assets/covers/ua5-400.webp 400w" sizes="54px" type="image/webp"><img src="assets/covers/ua5.jpg" alt="Undercover Archmage Book 5 — out now" loading="lazy" decoding="async" width="800" height="1131" /></picture>
-            </a>
-          </div>
-        </div>
-      </article>
-
-      <!-- ─── Monster Girl Sheriff (relaunch of Hell's Half-Acre, Sep 2026) ─── -->
-      <style>
-        #series-monster-girl-sheriff .badge { background: #A8401A; color: #F5EFE6; top: 44%; }  /* title runs along the top of this cover */
-        #series-monster-girl-sheriff .preorder-pill { display: inline-flex; align-items: center; gap: 7px; font-family: "Inter", sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #F2A06B; border: 1px solid rgba(224,103,43,0.45); border-radius: 999px; padding: 5px 14px; margin-bottom: 4px; }
-        #series-monster-girl-sheriff .preorder-pill::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #E0672B; box-shadow: 0 0 8px rgba(224,103,43,0.8); }
-        #series-monster-girl-sheriff .btn-ember { background: #E0672B; color: #1C0A03; box-shadow: 0 8px 24px rgba(224,103,43,0.30); }
-        #series-monster-girl-sheriff .btn-ember:hover { transform: translateY(-2px); background: #F2A06B; box-shadow: 0 12px 32px rgba(224,103,43,0.42); }
-        #series-monster-girl-sheriff .also-link:hover { color: #E0672B; }
-        #series-monster-girl-sheriff .cross-link a { color: #E0672B; }
-        #series-monster-girl-sheriff .rc-release { font-size: 13px; color: var(--muted); align-self: center; }
-        #series-monster-girl-sheriff .rc-release strong { color: #F2A06B; }
-      </style>
-      <article class="series-card reveal" id="series-monster-girl-sheriff">
-        <div class="hero-cover">
-          <span class="badge">Book 1 · Out now</span>
-          <picture><source srcset="assets/covers/mgs-400.webp 400w, assets/covers/mgs-600.webp 600w" sizes="(max-width: 600px) 36vw, 320px" type="image/webp"><img src="assets/covers/mgs.jpg" alt="Monster Girl Sheriff 1: Past Due cover — a monster girl harem LitRPG by Alex Savage" loading="lazy" decoding="async" width="800" height="1200" /></picture>
-        </div>
-        <div>
-          <h3>Monster Girl Sheriff 1: Past Due</h3>
-          <div class="subtitle">Book 1 of Monster Girl Sheriff · A Small Town Harem LitRPG</div>
-          <span class="ku-badge">Available on Kindle Unlimited</span>
-          <span class="preorder-pill">New name &amp; cover · formerly Hell&rsquo;s Half-Acre</span>
-          <p>Gray Dunn was a repo man until he wasn&rsquo;t, and now he&rsquo;s the seventh sheriff of Pleasant Bottom, a dying town built round a hellmouth. The town&rsquo;s behind on what it owes, the Tallyman&rsquo;s coming Thursday, and his deputy dug the graves for the last six men to hold the badge.</p>
-          <div class="meta">
-            <span>Urban Fantasy</span><span>Monster Girl</span><span>Harem LitRPG</span>
-          </div>
-          <div class="actions">
-            <a class="btn btn-ember" href="https://links.alexsavageauthor.com/mgs" target="_blank" rel="noopener">Buy on Amazon</a>
-            <a class="also-link" href="monster-girl-sheriff-1.html">Read more about Book 1 →</a>
-            <a class="also-link" href="monster-girl-sheriff.html">Series page →</a>
-            <span class="rc-release">Released <strong>July 26, 2026</strong></span>
-          </div>
-        </div>
-      </article>
-
-      <!-- ─── WarMage of Arkley ─── -->
-      <article class="series-card reveal" id="series-warmage-arkley">
-        <div class="hero-cover">
-          <span class="badge">Book 1 of 3 · trilogy complete</span>
-          <picture><source srcset="assets/covers/wa1-400.webp 400w, assets/covers/wa1-600.webp 600w" sizes="(max-width: 600px) 36vw, 320px" type="image/webp"><img src="assets/covers/wa1.jpg" alt="The WarMage of Arkley Book 1 cover — Alex Savage" loading="lazy" decoding="async" width="832" height="1248" /></picture>
-        </div>
-        <div>
-          <h3>The WarMage of Arkley</h3>
-          <div class="subtitle">A Slice-of-Life Apocalypse</div>
-          <span class="ku-badge">Available on Kindle Unlimited</span>
-          <p>After years on the run across the multiverse, all he wanted was the school run, hot chocolate piled high with marshmallows, and a few high-stakes games of Keepy Uppy with his daughter Edie. Then the backyard sprouted a dimensional tear. It&rsquo;s all a bit of a hassle, to be honest.</p>
-          <div class="meta">
-            <span>LitRPG / System</span><span>Single Dad</span><span>Cozy Apocalypse</span>
-          </div>
-          <div class="actions">
-            <a class="btn btn-primary" href="https://links.alexsavageauthor.com/wa1" target="_blank" rel="noopener">Start Book 1 on Amazon</a>
-            <a class="also-link" href="the-warmage-of-arkley-1.html">Read more about Book 1 →</a>
-            <a class="also-link" href="the-warmage-of-arkley.html">Series page →</a>
-          </div>
-          <div class="more-row">
-            <span class="label">Also in this series:</span>
-            <a class="thumb" href="https://links.alexsavageauthor.com/wa2" target="_blank" rel="noopener" aria-label="The WarMage of Arkley Book 2">
-              <picture><source srcset="assets/covers/wa2-200.webp 200w, assets/covers/wa2-400.webp 400w" sizes="54px" type="image/webp"><img src="assets/covers/wa2.jpg" alt="The WarMage of Arkley Book 2" loading="lazy" decoding="async" width="832" height="1248" /></picture>
-            </a>
-            <a class="thumb is-new" href="https://links.alexsavageauthor.com/wa3" target="_blank" rel="noopener" aria-label="The WarMage of Arkley Book 3 — out now">
-              <picture><source srcset="assets/covers/wa3-200.webp" type="image/webp"><img src="assets/covers/wa3.jpg" alt="The WarMage of Arkley Book 3 — out now" loading="lazy" decoding="async" width="1000" height="1778" /></picture>
-            </a>
-          </div>
-        </div>
-      </article>
-
-
-    </div>
-  </div>
-</section>
-
-<!-- ════════════ HAREM-LIT CALLOUT ════════════ -->
-<section id="harem-lit" style="padding: 40px 0 80px;">
-  <div class="container">
-    <div class="hl-callout reveal">
-      <div>
-        <p class="eyebrow">— Also on —</p>
-        <h3><em>harem-lit.com</em> — the home of the genre.</h3>
-        <p>The community hub for haremlit readers. Reviews, tier lists, recommendations, and direct connection with the authors. Find Alex's full catalogue alongside everyone else writing in the lane.</p>
+    <div class="matcher-controls" role="region" aria-label="Series genre and vibe filter">
+      <div class="matcher-bar-top">
+        <span class="matcher-label">Filter by Sub-Genre</span>
+        <span class="matcher-status" id="matcher-status" aria-live="polite">Showing all 7 series · <a class="inline-link" href="haremlit-books.html">Haremlit: where to start →</a></span>
       </div>
-      <a class="btn-coral" href="https://harem-lit.com" target="_blank" rel="noopener">Visit harem-lit.com →</a>
+      <div class="filter-row" id="vibe-filters">
+        <button type="button" class="filter-btn" data-vibe="all" data-guide-href="haremlit-books.html" data-guide-label="Haremlit: where to start" aria-pressed="true">All 7 Series</button>
+        <button type="button" class="filter-btn" data-vibe="academy" data-guide-href="magic-academy-haremlit.html" data-guide-label="Magic Academy Haremlit guide" aria-pressed="false">Magic Academy Harem</button>
+        <button type="button" class="filter-btn" data-vibe="litrpg" data-guide-href="harem-litrpg.html" data-guide-label="Harem LitRPG guide" aria-pressed="false">Harem LitRPG &amp; Isekai</button>
+        <button type="button" class="filter-btn" data-vibe="slice-of-life" data-guide-href="slice-of-life-harem-litrpg.html" data-guide-label="Slice-of-Life Harem LitRPG guide" aria-pressed="false">Slice-of-Life LitRPG</button>
+        <button type="button" class="filter-btn" data-vibe="healer" data-guide-href="healer-litrpg.html" data-guide-label="Healer LitRPG guide" aria-pressed="false">Healer LitRPG</button>
+        <button type="button" class="filter-btn" data-vibe="monster-girls" data-guide-href="monster-girl-harem.html" data-guide-label="Monster Girl Harem guide" aria-pressed="false">Sci-Fi &amp; Monster Girls</button>
+        <button type="button" class="filter-btn" data-vibe="urban-fantasy" data-guide-href="urban-fantasy-harem.html" data-guide-label="Urban Fantasy Harem guide" aria-pressed="false">Urban Fantasy Harem</button>
+      </div>
+    </div>
+
+    <div class="series-grid" id="series-grid">
+
+      <!-- 1. Spacecats Are Easy -->
+      <article class="series-card" id="series-spacecats-are-easy" data-vibes="litrpg monster-girls">
+        <a class="series-cover-wrap" href="spacecats-are-easy.html" aria-label="Spacecats Are Easy series details">
+          <picture>
+            <source srcset="assets/covers/sc1-400.webp?v=2 400w, assets/covers/sc1-600.webp?v=2 600w" sizes="(max-width: 560px) 210px, 180px" type="image/webp" />
+            <img class="book-cover" src="assets/covers/sc1.jpg?v=2" alt="Spacecats Are Easy cover — Book 1, a catgirl space harem LitRPG by Alex Savage" loading="lazy" decoding="async" width="800" height="1280" />
+          </picture>
+        </a>
+        <div class="series-body">
+          <p class="series-meta-line">2 Books · Kindle Unlimited · Book 2 Dec 4</p>
+          <h3 class="series-title">Spacecats Are Easy</h3>
+          <p class="series-subtitle">Book 1 of Spacecats Are Easy</p>
+          <p class="series-hook">Now, though, he&rsquo;s the only human being left alive&hellip; well, anywhere, and the star system he&rsquo;s landed in is run by cats. Book 1 is out now; Book 2 is out December 4.</p>
+          <p class="series-genres">Catgirls in Space · Harem LitRPG · Isekai</p>
+          <div class="series-actions">
+            <a class="btn btn-primary" href="https://links.alexsavageauthor.com/sc1" target="_blank" rel="noopener">Read Book 1 on Amazon</a>
+            <a class="btn btn-secondary" href="spacecats-are-easy.html">Series Details →</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2. Ravenwick Academy (Undercover Archmage) -->
+      <article class="series-card" id="series-undercover-archmage" data-vibes="academy">
+        <a class="series-cover-wrap" href="ravenwick-academy.html" aria-label="Ravenwick Academy series details">
+          <picture>
+            <source srcset="assets/covers/ua1-400.webp 400w, assets/covers/ua1-600.webp 600w" sizes="(max-width: 560px) 210px, 180px" type="image/webp" />
+            <img class="book-cover" src="assets/covers/ua1.jpg" alt="Undercover Archmage Book 1 cover — Alex Savage" loading="lazy" decoding="async" width="354" height="500" />
+          </picture>
+        </a>
+        <div class="series-body">
+          <p class="series-meta-line">5 Books · Kindle Unlimited · Complete</p>
+          <h3 class="series-title">Undercover Archmage</h3>
+          <p class="series-subtitle">Book 1 of Ravenwick Academy</p>
+          <p class="series-hook">The students think he&rsquo;s a master Battle Mage. He&rsquo;s really just a master of the 9mm. They have fireballs. He has a Glock.</p>
+          <p class="series-genres">Black Ops · Magic Academy · Action Haremlit</p>
+          <div class="series-actions">
+            <a class="btn btn-primary" href="https://links.alexsavageauthor.com/ua1" target="_blank" rel="noopener">Read Book 1 on Amazon</a>
+            <a class="btn btn-secondary" href="ravenwick-academy.html">Series Details →</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3. The WarMage of Arkley -->
+      <article class="series-card" id="series-warmage-arkley" data-vibes="litrpg slice-of-life">
+        <a class="series-cover-wrap" href="the-warmage-of-arkley.html" aria-label="The WarMage of Arkley series details">
+          <picture>
+            <source srcset="assets/covers/wa1-400.webp 400w, assets/covers/wa1-600.webp 600w" sizes="(max-width: 560px) 210px, 180px" type="image/webp" />
+            <img class="book-cover" src="assets/covers/wa1.jpg" alt="The WarMage of Arkley Book 1 cover — Alex Savage" loading="lazy" decoding="async" width="832" height="1248" />
+          </picture>
+        </a>
+        <div class="series-body">
+          <p class="series-meta-line">3 Books · Kindle Unlimited · Trilogy Complete</p>
+          <h3 class="series-title">The WarMage of Arkley</h3>
+          <p class="series-subtitle">A Slice-of-Life Apocalypse</p>
+          <p class="series-hook">Single dad, System interface, school run. The marshmallows are non-negotiable. Book 3 is out and the trilogy is complete.</p>
+          <p class="series-genres">LitRPG / System · Single Dad · Cozy Apocalypse</p>
+          <div class="series-actions">
+            <a class="btn btn-primary" href="https://links.alexsavageauthor.com/wa1" target="_blank" rel="noopener">Read Book 1 on Amazon</a>
+            <a class="btn btn-secondary" href="the-warmage-of-arkley.html">Series Details →</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4. The Hambledon Free Company (Chirurgeon) -->
+      <article class="series-card" id="series-hambledon-free-company" data-vibes="healer litrpg">
+        <a class="series-cover-wrap" href="the-hambledon-free-company.html" aria-label="The Hambledon Free Company series details">
+          <picture>
+            <source srcset="assets/covers/chir-400.webp 400w, assets/covers/chir-600.webp 600w" sizes="(max-width: 560px) 210px, 180px" type="image/webp" />
+            <img class="book-cover" src="assets/covers/chir.jpg" alt="Chirurgeon Book 1 cover — The Hambledon Free Company by Alex Savage" loading="lazy" decoding="async" width="666" height="1000" />
+          </picture>
+        </a>
+        <div class="series-body">
+          <p class="series-meta-line">3 Books · Kindle Unlimited · Books 1–3 Out Now</p>
+          <h3 class="series-title">Chirurgeon</h3>
+          <p class="series-subtitle">Book 1 of The Hambledon Free Company</p>
+          <p class="series-hook">Pittsburgh ER nurse pulled into a dying world mid-trauma. Mercenary company, system bracer, three dangerous women. Books 1 to 3 are out now.</p>
+          <p class="series-genres">Healer LitRPG · Isekai · Progression Fantasy</p>
+          <div class="series-actions">
+            <a class="btn btn-primary" href="https://links.alexsavageauthor.com/chir" target="_blank" rel="noopener">Read Book 1 on Amazon</a>
+            <a class="btn btn-secondary" href="the-hambledon-free-company.html">Series Details →</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 5. Bourbon & Brimstone (Accidental Succubus Wrangler) -->
+      <article class="series-card" id="series-bourbon-brimstone" data-vibes="monster-girls slice-of-life urban-fantasy">
+        <a class="series-cover-wrap" href="bourbon-and-brimstone.html" aria-label="Bourbon &amp; Brimstone series details">
+          <picture>
+            <source srcset="assets/covers/asw-400.webp 400w, assets/covers/asw-600.webp 600w" sizes="(max-width: 560px) 210px, 180px" type="image/webp" />
+            <img class="book-cover" src="assets/covers/asw.jpg" alt="Accidental Succubus Wrangler cover — Bourbon &amp; Brimstone Book 1, a monster girl harem comedy by Alex Savage" loading="lazy" decoding="async" width="799" height="1200" />
+          </picture>
+        </a>
+        <div class="series-body">
+          <p class="series-meta-line">2 Books · Kindle Unlimited · Books 1 &amp; 2 Out Now</p>
+          <h3 class="series-title">Accidental Succubus Wrangler</h3>
+          <p class="series-subtitle">Book 1 of Bourbon &amp; Brimstone</p>
+          <p class="series-hook">Three succubi on the loose. Thirty-three days of freedom. One bartender. Books 1 and 2 are out now.</p>
+          <p class="series-genres">Monster Girl · Harem Comedy · Reverse Isekai</p>
+          <div class="series-actions">
+            <a class="btn btn-primary" href="https://links.alexsavageauthor.com/asw" target="_blank" rel="noopener">Read Book 1 on Amazon</a>
+            <a class="btn btn-secondary" href="bourbon-and-brimstone.html">Series Details →</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 6. Monster Girl Sheriff -->
+      <article class="series-card" id="series-monster-girl-sheriff" data-vibes="monster-girls urban-fantasy litrpg">
+        <a class="series-cover-wrap" href="monster-girl-sheriff.html" aria-label="Monster Girl Sheriff series details">
+          <picture>
+            <source srcset="assets/covers/mgs-400.webp 400w, assets/covers/mgs-600.webp 600w" sizes="(max-width: 560px) 210px, 180px" type="image/webp" />
+            <img class="book-cover" src="assets/covers/mgs.jpg" alt="Monster Girl Sheriff 1: Past Due cover — a monster girl harem LitRPG by Alex Savage" loading="lazy" decoding="async" width="800" height="1200" />
+          </picture>
+        </a>
+        <div class="series-body">
+          <p class="series-meta-line">1 Book · Kindle Unlimited · Out Now</p>
+          <h3 class="series-title">Monster Girl Sheriff</h3>
+          <p class="series-subtitle">Book 1: Past Due · Formerly Hell&rsquo;s Half-Acre</p>
+          <p class="series-hook">Repo man turned sheriff of a town that owes the thing underneath it. The Tallyman comes Thursday. Formerly Hell&rsquo;s Half-Acre.</p>
+          <p class="series-genres">Urban Fantasy · Monster Girl · Harem LitRPG</p>
+          <div class="series-actions">
+            <a class="btn btn-primary" href="https://links.alexsavageauthor.com/mgs" target="_blank" rel="noopener">Read Book 1 on Amazon</a>
+            <a class="btn btn-secondary" href="monster-girl-sheriff.html">Series Details →</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 7. Dark Age Academy (Stone Cold Archmage) -->
+      <article class="series-card" id="series-dark-age-academy" data-vibes="academy">
+        <a class="series-cover-wrap" href="stone-cold-archmage.html" aria-label="Stone Cold Archmage details">
+          <picture>
+            <source srcset="assets/covers/sca-400.webp 400w, assets/covers/sca-600.webp 600w" sizes="(max-width: 560px) 210px, 180px" type="image/webp" />
+            <img class="book-cover" src="assets/covers/sca.jpg" alt="Stone Cold Archmage cover — Dark Age Academy Book 1, a humorous men&rsquo;s magic academy fantasy by Alex Savage" loading="lazy" decoding="async" width="800" height="1280" />
+          </picture>
+        </a>
+        <div class="series-body">
+          <p class="series-meta-line">1 Book · Kindle Unlimited · Out Now</p>
+          <h3 class="series-title">Stone Cold Archmage</h3>
+          <p class="series-subtitle">Book 1 of Dark Age Academy</p>
+          <p class="series-hook">Every fall, some drunk kid climbs the statue in the Hollowmere quad and sticks a traffic cone on its head. This fall, though, the statue went and sneezed.</p>
+          <p class="series-genres">Magic Academy · Humorous Fantasy · Found Family</p>
+          <div class="series-actions">
+            <a class="btn btn-primary" href="https://links.alexsavageauthor.com/sca" target="_blank" rel="noopener">Read Book 1 on Amazon</a>
+            <a class="btn btn-secondary" href="stone-cold-archmage.html">Series Details →</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="matcher-footer-note">
+      <span>Looking for book-by-book lists, Audible editions, or German &amp; Spanish translations?</span>
+      <a class="btn btn-secondary" href="reading-order.html">View Full Reading Order →</a>
     </div>
   </div>
 </section>
 
-<!-- ════════════ READER PRAISE ════════════ -->
-<section class="praise">
+<!-- ════════════ NEWSLETTER / FREE BOOK STRIP ════════════ -->
+<section class="site-section" id="newsletter" aria-labelledby="newsletter-heading">
   <div class="container">
-    <div class="section-head reveal" style="margin-bottom: 24px;">
-      <span class="number">—</span>
-      <h2 style="font-size: clamp(26px, 4vw, 34px);">Readers are saying</h2>
+    <div class="newsletter-strip">
+      <div class="newsletter-grid">
+        <div>
+          <span class="section-index">Free Novella + Release Alerts</span>
+          <h2 id="newsletter-heading">Want the next book before the algorithm finds it?</h2>
+          <p class="lead-copy">Sign up and the free novella, <em>A Day in the Life of a Battle Mage</em>, comes straight away, then three emails about the books over the next couple of weeks. After that it&rsquo;s new releases, sales and the odd book from an author friend.</p>
+          <div class="btn-row">
+            <a class="btn btn-brass" href="https://dl.bookfunnel.com/vhv0c6fvo0" target="_blank" rel="noopener">Get <em>A Day in the Life of a Battle Mage</em> Free →</a>
+          </div>
+        </div>
+
+        <div>
+          <form class="newsletter-form" id="ns-form" action="https://assets.mailerlite.com/jsonp/2489284/forms/192551302038815894/subscribe" method="post" novalidate>
+            <label for="ns-email" class="sr-only">Email address</label>
+            <input id="ns-email" name="fields[email]" type="email" placeholder="your@email.com" required autocomplete="email" />
+            <input type="hidden" name="ml-submit" value="1" />
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+          <div id="ns-error" class="newsletter-error" role="alert">That didn&rsquo;t go through. Check the address and try again, or use the free book button.</div>
+          <div id="ns-confirm" class="newsletter-confirm" role="status" aria-live="polite">Sent. Check your inbox — talk soon.</div>
+          <p class="newsletter-meta">Prefer zero email? <a class="inline-link" href="https://links.alexsavageauthor.com/author" target="_blank" rel="noopener">Follow Alex on Amazon</a> — one click, and Amazon pings you on release day.</p>
+          <p class="newsletter-perks">New Releases and Sales · Unsubscribe in One Click</p>
+        </div>
+      </div>
     </div>
-    <div class="praise-grid reveal">
-      <div class="praise-card">
-        <div class="quote">“A bullet is faster than a spell.”</div>
-      <div class="praise-card">
-        <div class="quote">“An absolute ton of personality, an intriguing world, really engaging prose. A fantastic vibe.”</div>
-      <div class="praise-card">
-        <div class="quote">“A fun, quick read. Guns, girls, and magic.”</div>
-      <div class="praise-card">
-        <div class="quote">“Nice world building with a good touch of otherworldly horror. The characters are fun and well developed.”</div>
-    </div>
-    <p style="text-align:center; margin-top: 24px; font-size:13px; color:var(--muted); letter-spacing:0.04em;">
-      Verified 5★ Amazon reviews. Read more on each book&rsquo;s Amazon page.
-    </p>
   </div>
 </section>
 
-<!-- ════════════ ABOUT ════════════ -->
-<section id="about">
+<!-- ════════════ READER PRAISE & ABOUT ALEX ════════════ -->
+<section class="site-section" id="about" aria-labelledby="about-heading">
   <div class="container">
-    <div class="section-head reveal">
-      <span class="number">02 —</span>
-      <h2>About <em>Alex</em></h2>
+    <div class="section-header">
+      <span class="section-index">02 // Field Notes</span>
+      <h2 class="section-title" id="about-heading">Readers &amp; Author</h2>
     </div>
 
-    <div class="about-grid about">
-      <div class="about-portrait reveal">
+    <div class="praise-grid" aria-label="Verified Amazon reader quotes">
+      <div class="praise-card">
+        <blockquote>&ldquo;A bullet is faster than a spell.&rdquo;</blockquote>
+      </div>
+      <div class="praise-card">
+        <blockquote>&ldquo;An absolute ton of personality, an intriguing world, really engaging prose. A fantastic vibe.&rdquo;</blockquote>
+      </div>
+      <div class="praise-card">
+        <blockquote>&ldquo;A fun, quick read. Guns, girls, and magic.&rdquo;</blockquote>
+      </div>
+      <div class="praise-card">
+        <blockquote>&ldquo;Nice world building with a good touch of otherworldly horror. The characters are fun and well developed.&rdquo;</blockquote>
+      </div>
+    </div>
+    <p class="praise-footnote">Verified 5★ Amazon reviews. Read more on each book&rsquo;s Amazon page.</p>
+
+    <div class="about-grid">
+      <div class="about-portrait">
         <picture>
-          <source srcset="assets/alex-savage-portrait-social/profile-800.jpg 800w, assets/alex-savage-portrait-social/profile-1024.jpg 1024w, assets/alex-savage-portrait-social/profile-2048.jpg 2048w" sizes="(max-width: 900px) 100vw, 480px" />
+          <source srcset="assets/alex-savage-portrait-social/profile-800.jpg 800w, assets/alex-savage-portrait-social/profile-1024.jpg 1024w, assets/alex-savage-portrait-social/profile-2048.jpg 2048w" sizes="(max-width: 820px) 240px, 280px" />
           <img src="assets/alex-savage-portrait.jpg" alt="Alex Savage — a hooded figure in profile against a deep-purple sky, gold sparks at the shoulder. The author mark." loading="lazy" decoding="async" width="720" height="1280" />
         </picture>
       </div>
-      <div class="reveal">
+      <div class="about-copy">
         <p class="lead">Hi! I&rsquo;m Alex Savage.</p>
         <p>I&rsquo;ve been writing forever, but Haremlit has, recently, become my life. Trailer Park Elves for the win! If I can capture 0.1% of the vibe there, I&rsquo;ll be winning.</p>
-        <p>My first series, <a href="ravenwick-academy.html" style="color: var(--gold);">Undercover Archmage</a>, seeks to be a bit of a different take on Academy novels. One where private tutoring is very much encouraged.</p>
-        <p>My second series, <a href="the-warmage-of-arkley.html" style="color: var(--gold);">The WarMage of Arkley</a>, is a slice-of-life Apocalypse where we see exactly how far a dad will go to protect his daughter. Which, as he&rsquo;s a Supremacy-grade Mage, is pretty far indeed&hellip;</p>
-        <p style="color: var(--muted); font-size: 15px;">Since then: <a href="the-hambledon-free-company.html" style="color: var(--gold);">The Hambledon Free Company</a>, <a href="monster-girl-sheriff.html" style="color: var(--gold);">Monster Girl Sheriff</a> and <a href="bourbon-and-brimstone.html" style="color: var(--gold);">Bourbon &amp; Brimstone</a>. Alex Savage is a pen name, and it&rsquo;s staying that way.</p>
-        <div class="cta-row">
-          <a class="btn btn-coral" href="#patreon">Get Early Chapters →</a>
-          <a class="btn btn-ghost" href="https://links.alexsavageauthor.com/author" target="_blank" rel="noopener">Amazon Author Page</a>
+        <p>My first series, <a class="inline-link" href="ravenwick-academy.html">Undercover Archmage</a>, seeks to be a bit of a different take on Academy novels. One where private tutoring is very much encouraged.</p>
+        <p>My second series, <a class="inline-link" href="the-warmage-of-arkley.html">The WarMage of Arkley</a>, is a slice-of-life Apocalypse where we see exactly how far a dad will go to protect his daughter. Which, as he&rsquo;s a Supremacy-grade Mage, is pretty far indeed&hellip;</p>
+        <p>Since then: <a class="inline-link" href="the-hambledon-free-company.html">The Hambledon Free Company</a>, <a class="inline-link" href="monster-girl-sheriff.html">Monster Girl Sheriff</a> and <a class="inline-link" href="bourbon-and-brimstone.html">Bourbon &amp; Brimstone</a>. Alex Savage is a pen name, and it&rsquo;s staying that way.</p>
+        <div class="btn-row">
+          <a class="btn btn-secondary" href="https://links.alexsavageauthor.com/author" target="_blank" rel="noopener">Amazon Author Page →</a>
+          <a class="btn btn-brass" href="#patreon">Get Early Chapters →</a>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ════════════ READER'S GUIDES ════════════ -->
-<section id="guides" style="padding: 30px 0 50px;">
-  <div class="container" style="max-width: 860px; text-align: center;">
-    <h2 style="font-family: 'Fraunces', serif; font-weight: 500; font-size: clamp(26px, 4vw, 36px); margin: 0 0 10px;">Reader&rsquo;s guides to haremlit</h2>
-    <p style="color: var(--muted); font-size: 16px; margin: 0 auto 22px; max-width: 620px;">What to read next, by sub-genre, with the first book, the book count and whether each series is finished.</p>
-    <div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center;">
-      <a href="haremlit-books.html" style="border: 1px solid rgba(245,239,230,0.25); border-radius: 999px; padding: 9px 16px; font-size: 13.5px; letter-spacing: 0.03em;">Haremlit: where to start</a>
-      <a href="harem-litrpg.html" style="border: 1px solid rgba(245,239,230,0.25); border-radius: 999px; padding: 9px 16px; font-size: 13.5px; letter-spacing: 0.03em;">Harem LitRPG</a>
-      <a href="magic-academy-haremlit.html" style="border: 1px solid rgba(245,239,230,0.25); border-radius: 999px; padding: 9px 16px; font-size: 13.5px; letter-spacing: 0.03em;">Harem academy books</a>
-      <a href="books-like-dungeon-diving-101.html" style="border: 1px solid rgba(245,239,230,0.25); border-radius: 999px; padding: 9px 16px; font-size: 13.5px; letter-spacing: 0.03em;">Books like Dungeon Diving 101</a>
-      <a href="slice-of-life-harem-litrpg.html" style="border: 1px solid rgba(245,239,230,0.25); border-radius: 999px; padding: 9px 16px; font-size: 13.5px; letter-spacing: 0.03em;">Slice of life harem LitRPG</a>
-      <a href="isekai-harem.html" style="border: 1px solid rgba(245,239,230,0.25); border-radius: 999px; padding: 9px 16px; font-size: 13.5px; letter-spacing: 0.03em;">Isekai harem</a>
-      <a href="monster-girl-harem.html" style="border: 1px solid rgba(245,239,230,0.25); border-radius: 999px; padding: 9px 16px; font-size: 13.5px; letter-spacing: 0.03em;">Monster girl harem</a>
-<a href="urban-fantasy-harem.html" style="border: 1px solid rgba(245,239,230,0.25); border-radius: 999px; padding: 9px 16px; font-size: 13.5px; letter-spacing: 0.03em;">Urban fantasy harem</a>
-      <a href="action-haremlit.html" style="border: 1px solid rgba(245,239,230,0.25); border-radius: 999px; padding: 9px 16px; font-size: 13.5px; letter-spacing: 0.03em;">Action harem fantasy</a>
-      <a href="system-apocalypse-haremlit.html" style="border: 1px solid rgba(245,239,230,0.25); border-radius: 999px; padding: 9px 16px; font-size: 13.5px; letter-spacing: 0.03em;">System apocalypse harem</a>
-      <a href="single-dad-litrpg.html" style="border: 1px solid rgba(245,239,230,0.25); border-radius: 999px; padding: 9px 16px; font-size: 13.5px; letter-spacing: 0.03em;">Single-dad LitRPG</a>
-      <a href="healer-litrpg.html" style="border: 1px solid rgba(245,239,230,0.25); border-radius: 999px; padding: 9px 16px; font-size: 13.5px; letter-spacing: 0.03em;">Healer LitRPG</a>
-    </div>
-  </div>
-</section>
-
-<!-- ════════════ NEWSLETTER ════════════ -->
-<section id="newsletter">
+<!-- ════════════ PATREON & COMMUNITY TWO-COLUMN STRIP ════════════ -->
+<section class="site-section" id="patreon" aria-label="Patreon and community">
   <div class="container">
-    <div class="newsletter-block reveal">
-      <h2>Want the next book before the algorithm finds it?</h2>
-      <p class="lead-copy">Sign up and the free novella, <em>A Day in the Life of a Battle Mage</em>, comes straight away, then three emails about the books over the next couple of weeks. After that it’s new releases, sales and the odd book from an author friend.</p>
-      <p style="margin: 0 0 26px;"><a class="btn btn-primary" href="https://dl.bookfunnel.com/vhv0c6fvo0" target="_blank" rel="noopener">Get <em>A Day in the Life of a Battle Mage</em> free →</a></p>
+    <div class="community-grid">
+      <div class="community-panel">
+        <div class="community-panel-head">
+          <img class="savagery-mark" src="assets/savagery-co-light.svg" width="52" height="66" alt="Savagery &amp; Co. — the Alex Savage Patreon" loading="lazy" />
+          <div>
+            <span class="mono-meta ku-tag">Savagery &amp; Co. Patreon</span>
+            <h2>Read the chapters before anyone else.</h2>
+          </div>
+        </div>
+        <p>Behind-the-scenes notes, character sketches, occasional unhinged voice memos about plotting. If you want to see how the sausage gets made — and get it served warm — Savagery &amp; Co. is where it happens.</p>
+        <ul class="patreon-perks">
+          <li>Early chapters every Friday</li>
+          <li>Bonus scenes you won&rsquo;t see on Amazon</li>
+          <li>Vote on what gets written next</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://www.patreon.com/c/SavageryandCo" target="_blank" rel="noopener">Become a Patron</a>
+          <a class="btn btn-secondary" href="patreon.html">See the tiers &amp; loot →</a>
+        </div>
+      </div>
 
-      <form class="newsletter-form" id="ns-form" action="https://assets.mailerlite.com/jsonp/2489284/forms/192551302038815894/subscribe" method="post" novalidate>
-        <label for="ns-email" class="sr-only">Email address</label>
-        <input id="ns-email" name="fields[email]" type="email" placeholder="your@email.com" required autocomplete="email" />
-        <input type="hidden" name="ml-submit" value="1" />
-        <button type="submit">Subscribe</button>
-      </form>
-      <div id="ns-error" role="alert" style="display: none; margin-top: 14px; color: #FF9DB0; font-size: 15px;">That didn&rsquo;t go through. Check the address and try again, or use the free book button above.</div>
-      <div id="ns-confirm" class="newsletter-confirm" role="status" aria-live="polite">Sent. Check your inbox — talk soon.</div>
-
-      <p style="margin: 18px 0 0; font-size: 14px; color: var(--muted);">Prefer zero email? <a href="https://links.alexsavageauthor.com/author" target="_blank" rel="noopener" style="color: var(--gold);">Follow Alex on Amazon</a> — one click, and Amazon pings you on release day.</p>
-
-      <ul class="newsletter-perks">
-        <li>New releases and sales</li>
-        <li>Unsubscribe in one click</li>
-      </ul>
+      <div class="community-panel" id="harem-lit">
+        <span class="mono-meta ku-tag" style="margin-bottom: 10px;">Community Hub</span>
+        <h2 style="margin-bottom: 16px;">harem-lit.com — the home of the genre.</h2>
+        <p>The community hub for haremlit readers. Reviews, tier lists, recommendations, and direct connection with the authors. Find Alex&rsquo;s full catalogue alongside everyone else writing in the lane.</p>
+        <div class="btn-row">
+          <a class="btn btn-brass" href="https://harem-lit.com" target="_blank" rel="noopener">Visit harem-lit.com →</a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ════════════ PATREON ════════════ -->
-<section id="patreon">
-  <div class="container">
-    <div class="patreon-block reveal">
-      <img class="savagery-mark" src="assets/savagery-co-light.svg" width="600" height="760" alt="Savagery &amp; Co. — the Alex Savage Patreon" />
-      <h2><span class="sr-only">Savagery &amp; Co. Patreon — </span>Read the chapters <em>before</em> anyone else.</h2>
-      <p class="lead-copy">Behind-the-scenes notes, character sketches, occasional unhinged voice memos about plotting. If you want to see how the sausage gets made — and get it served warm — Savagery &amp; Co. is where it happens.</p>
-      <ul class="patreon-perks">
-        <li>Early chapters every Friday</li>
-        <li>Bonus scenes you won&rsquo;t see on Amazon</li>
-        <li>Vote on what gets written next</li>
-      </ul>
-      <a class="btn btn-coral" href="https://www.patreon.com/c/SavageryandCo" target="_blank" rel="noopener">Become a Patron</a>
-      <a class="btn btn-ghost" href="patreon.html" style="margin-left: 10px;">See the tiers &amp; loot →</a>
-    </div>
-  </div>
-</section>
-
-<!-- ════════════ FOOTER ════════════ -->
 </main>
+
+<!-- ════════════ MINIMAL ARCHITECTURAL FOOTER ════════════ -->
 <footer class="site" id="contact">
   <div class="container">
     <div class="footer-grid">
       <div class="col">
         <div class="footer-brand">Alex Savage</div>
-        <div class="footer-brand-note">Action haremlit. Overpowered men who&rsquo;d rather keep their heads down, the trouble that won&rsquo;t let them, and the women who refuse to let any of them disappear quietly.</div>
+        <p class="footer-brand-note">Action haremlit. Overpowered men who&rsquo;d rather keep their heads down, the trouble that won&rsquo;t let them, and the women who refuse to let any of them disappear quietly.</p>
         <p class="footer-signature">— Pen name. Kept that way on purpose.</p>
       </div>
 
       <div class="col">
         <h3>Read</h3>
+        <a href="#matcher">Start Here</a>
+        <a href="reading-order.html">Reading Order</a>
         <a href="https://links.alexsavageauthor.com/author" target="_blank" rel="noopener">Amazon Author Page</a>
-        <a href="https://harem-lit.com" target="_blank" rel="noopener" style="color: var(--coral-soft); font-weight: 600;">harem-lit.com — the genre hub ↗</a>
         <a href="https://www.audible.com/author/Alex-Savage/B0GHNM9MHZ" target="_blank" rel="noopener">Audiobooks on Audible</a>
-        <a href="haremlit-books.html">Guide: haremlit books</a>
-        <a href="harem-litrpg.html">Guide: harem LitRPG</a>
-        <a href="action-haremlit.html">Guide: action haremlit</a>
-        <a href="magic-academy-haremlit.html">Guide: magic academy haremlit</a>
-        <a href="single-dad-litrpg.html">Guide: single-dad LitRPG</a>
-        <a href="system-apocalypse-haremlit.html">Guide: system apocalypse</a>
-        <a href="healer-litrpg.html">Guide: healer LitRPG</a>
-        <a href="slice-of-life-harem-litrpg.html">Guide: slice of life harem</a>
-        <a href="isekai-harem.html">Guide: isekai harem</a>
-        <a href="monster-girl-harem.html">Guide: monster girl harem</a>
-        <a href="urban-fantasy-harem.html">Guide: urban fantasy harem</a>
-        <a href="books-like-dungeon-diving-101.html">Books like Dungeon Diving 101</a>
+        <a class="footer-accent" href="https://harem-lit.com" target="_blank" rel="noopener">harem-lit.com — the genre hub ↗</a>
       </div>
 
       <div class="col">
@@ -1915,53 +698,99 @@
       </div>
     </div>
 
+    <div class="footer-guides" id="guides">
+      <span class="footer-guides-label">Reader&rsquo;s Guides to Haremlit</span>
+      <div class="footer-guides-links">
+        <a href="haremlit-books.html">Haremlit: where to start</a>
+        <a href="harem-litrpg.html">Harem LitRPG</a>
+        <a href="magic-academy-haremlit.html">Harem academy books</a>
+        <a href="books-like-dungeon-diving-101.html">Books like Dungeon Diving 101</a>
+        <a href="slice-of-life-harem-litrpg.html">Slice of life harem LitRPG</a>
+        <a href="isekai-harem.html">Isekai harem</a>
+        <a href="monster-girl-harem.html">Monster girl harem</a>
+        <a href="urban-fantasy-harem.html">Urban fantasy harem</a>
+        <a href="action-haremlit.html">Action harem fantasy</a>
+        <a href="system-apocalypse-haremlit.html">System apocalypse harem</a>
+        <a href="single-dad-litrpg.html">Single-dad LitRPG</a>
+        <a href="healer-litrpg.html">Healer LitRPG</a>
+      </div>
+    </div>
+
     <div class="footer-bottom">
-      © 2026 Alex Savage. All rights reserved. · <a href="privacy.html" style="color: inherit; text-decoration: underline;">Privacy</a>
+      <span>© 2026 Alex Savage. All rights reserved.</span>
+      <a href="privacy.html">Privacy</a>
     </div>
   </div>
 </footer>
 
 <script>
-  /* Safety net (2026-09-02): .reveal starts at opacity 0 in CSS, so if this observer never fires
-     — no IntersectionObserver, a script error, a tab with no rendering frames — the page stayed
-     blank. Now: no-JS shows everything via .no-js, a missing IO shows everything, and a 2.5s
-     timer reveals anything still hidden. */
+  /* Pick Your Poison — lightweight vanilla JS series matcher */
   (function () {
-    var els = document.querySelectorAll('.reveal');
-    if (!('IntersectionObserver' in window)) {
-      els.forEach(function (el) { el.classList.add('in'); });
-    } else {
-      var io = new IntersectionObserver(function (entries) {
-        for (var i = 0; i < entries.length; i++) {
-          var e = entries[i];
-          if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    var filterBar = document.getElementById('vibe-filters');
+    var grid = document.getElementById('series-grid');
+    var status = document.getElementById('matcher-status');
+    if (!filterBar || !grid) return;
+
+    var buttons = Array.prototype.slice.call(filterBar.querySelectorAll('.filter-btn'));
+    var cards = Array.prototype.slice.call(grid.querySelectorAll('.series-card'));
+
+    function applyFilter(vibe) {
+      var visibleCount = 0;
+      cards.forEach(function (card) {
+        var vibes = (card.getAttribute('data-vibes') || '').split(/\s+/);
+        var match = vibe === 'all' || vibes.indexOf(vibe) !== -1;
+        card.hidden = !match;
+        if (match) visibleCount++;
+      });
+
+      grid.classList.toggle('is-single', visibleCount === 1);
+
+      buttons.forEach(function (btn) {
+        btn.setAttribute('aria-pressed', btn.getAttribute('data-vibe') === vibe ? 'true' : 'false');
+      });
+
+      if (status) {
+        var activeBtn = buttons.find(function (b) { return b.getAttribute('data-vibe') === vibe; });
+        var guideHref = activeBtn ? activeBtn.getAttribute('data-guide-href') : '';
+        var guideLabel = activeBtn ? activeBtn.getAttribute('data-guide-label') : '';
+        var countText = vibe === 'all'
+          ? 'Showing all ' + cards.length + ' series'
+          : 'Showing ' + visibleCount + ' matching series';
+        status.textContent = countText;
+        if (guideHref && guideLabel) {
+          status.appendChild(document.createTextNode(' · '));
+          var link = document.createElement('a');
+          link.className = 'inline-link';
+          link.href = guideHref;
+          link.textContent = guideLabel + ' →';
+          status.appendChild(link);
         }
-      }, { threshold: 0.12 });
-      els.forEach(function (el) { io.observe(el); });
+      }
     }
-    setTimeout(function () {
-      document.querySelectorAll('.reveal:not(.in)').forEach(function (el) { el.classList.add('in'); });
-    }, 2500);
+
+    filterBar.addEventListener('click', function (e) {
+      var btn = e.target.closest('.filter-btn');
+      if (!btn) return;
+      applyFilter(btn.getAttribute('data-vibe') || 'all');
+    });
   })();
 
   /* Newsletter form — posts to MailerLite without page reload.
-     Wired to "Alex Savage Site — Newsletter Signup" (consolidated account 2489284, form 192551302038815894, double opt-in). Repointed 2026-08-01 from legacy account 1042369. */
-  (function() {
+     Wired to "Alex Savage Site — Newsletter Signup" (consolidated account 2489284, form 192551302038815894, double opt-in). */
+  (function () {
     var f = document.getElementById('ns-form');
     var c = document.getElementById('ns-confirm');
     if (!f || !c) return;
-    /* Backmatter attribution (2026-08-20): links from book backmatter carry ?src=bm;
-       those signups post to "Alex Savage Site — Backmatter signups" (form 196354387602310189)
-       so MailerLite counts the source separately. Same group and flow either way. */
     try {
       if (new URLSearchParams(location.search).get('src') === 'bm') sessionStorage.setItem('as_src', 'bm');
       if (sessionStorage.getItem('as_src') === 'bm') f.action = 'https://assets.mailerlite.com/jsonp/2489284/forms/196354387602310189/subscribe';
     } catch (e) {}
-    f.addEventListener('submit', function(ev) {
+    f.addEventListener('submit', function (ev) {
       ev.preventDefault();
-      var email = (document.getElementById('ns-email') || {}).value || '';
+      var emailInput = document.getElementById('ns-email');
+      var email = (emailInput || {}).value || '';
       if (!email.match(/^[^\s@]+@[^\s@]+\.[^\s@]+$/)) {
-        document.getElementById('ns-email').focus();
+        if (emailInput) emailInput.focus();
         return;
       }
       var btn = f.querySelector('button[type="submit"]');
@@ -1972,42 +801,41 @@
         if (btn) { btn.disabled = false; btn.textContent = 'Subscribe'; }
         if (err) err.style.display = 'block';
       }
-      /* MailerLite answers with JSON ({"success":true}) and allows cross-origin reads,
-         so only show the confirmation when it actually says yes (fixed 2026-12-03). */
       fetch(f.action, {
         method: 'POST',
         headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
         body: new URLSearchParams(new FormData(f)).toString()
-      }).then(function(r) { return r.json(); }).then(function(d) {
+      }).then(function (r) { return r.json(); }).then(function (d) {
         if (d && d.success) {
           f.style.display = 'none';
           c.classList.add('show');
-          if (window.plausible) { try { window.plausible('Newsletter Signup'); } catch(e){} }
+          if (window.plausible) { try { window.plausible('Newsletter Signup'); } catch (e) {} }
         } else { fail(); }
       }).catch(fail);
     });
   })();
 
   /* Mobile menu toggle */
-  (function() {
+  (function () {
     var toggle = document.querySelector('.nav-toggle');
     var menu = document.getElementById('mobile-menu');
     if (!toggle || !menu) return;
-    toggle.addEventListener('click', function() {
-      var isOpen = menu.classList.toggle('open');
-      toggle.setAttribute('aria-expanded', isOpen);
-      toggle.textContent = isOpen ? '✕' : '☰';
+    function setOpen(open) {
+      menu.classList.toggle('open', open);
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      toggle.textContent = open ? '✕' : '☰';
+    }
+    toggle.addEventListener('click', function () {
+      setOpen(!menu.classList.contains('open'));
     });
-    // Close when clicking a link
-    menu.addEventListener('click', function(e) {
-      if (e.target.tagName === 'A') {
-        menu.classList.remove('open');
-        toggle.setAttribute('aria-expanded', 'false');
-        toggle.textContent = '☰';
-      }
+    menu.addEventListener('click', function (e) {
+      if (e.target.closest('a')) setOpen(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && menu.classList.contains('open')) setOpen(false);
     });
   })();
 </script>
-
 </body>
 </html>

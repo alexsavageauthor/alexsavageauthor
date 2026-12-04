@@ -27,12 +27,9 @@
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
 <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png" />
 <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png" />
-<meta name="theme-color" content="#160C24" />
-
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,300;1,400&family=Inter:wght@400;500;600&family=Caveat:wght@400;600&display=swap" />
-<noscript><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,300;1,400&family=Inter:wght@400;500;600&family=Caveat:wght@400;600&display=swap" rel="stylesheet" /></noscript>
+<meta name="theme-color" content="#121214" />
+<noscript>
+</noscript>
 
 <script defer data-domain="alexsavageauthor.com" src="https://plausible.io/js/script.js"></script>
 <script type="application/ld+json">
@@ -255,170 +252,36 @@
   ]
 }
 </script>
-<style>
-
-  :root {
-    --bg: #160C24;
-    --bg-2: #1F1336;
-    --surface: #271847;
-    --surface-2: #321F58;
-    --line: rgba(255,255,255,0.08);
-    --gold: #E8B756;
-    --gold-soft: #F4D27A;
-    --coral: #FF7E94;
-    --coral-soft: #FFB1BD;
-    --cream: #F5EFE6;
-    --muted: #B1A2CC;
-    --shadow: 0 24px 60px rgba(0,0,0,0.45);
-    --shadow-lg: 0 40px 100px rgba(0,0,0,0.55);
-    --radius: 14px;
-  }
-  *,*::before,*::after { box-sizing: border-box; }
-  html, body { margin: 0; padding: 0; }
-  body {
-    background: radial-gradient(1200px 700px at 80% -10%, rgba(232,183,86,0.12), transparent 60%),
-                radial-gradient(900px 600px at -10% 20%, rgba(255,126,148,0.10), transparent 60%),
-                linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 100%);
-    color: var(--cream);
-    font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
-    line-height: 1.6;
-    min-height: 100vh;
-    overflow-x: hidden;
-  }
-  a { color: inherit; text-decoration: none; }
-  img { max-width: 100%; display: block; }
-  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
-  .container { width: min(1180px, 92vw); margin-inline: auto; }
-
-  /* Nav */
-  nav.site { position: sticky; top: 0; z-index: 50; backdrop-filter: blur(14px); background: rgba(22, 12, 36, 0.72); border-bottom: 1px solid var(--line); }
-  nav.site .row { display: flex; align-items: center; justify-content: space-between; padding: 16px 0; }
-  nav.site .brand { display: flex; align-items: center; gap: 12px; font-family: "Fraunces", serif; font-weight: 600; font-size: 18px; letter-spacing: 0.04em; }
-  nav.site .brand .mark { width: 44px; height: 44px; flex-shrink: 0; filter: drop-shadow(0 4px 10px rgba(0,0,0,0.45)); }
-  nav.site .brand .mark img { width: 100%; height: 100%; display: block; }
-  nav.site .links { display: flex; gap: 28px; font-size: 13px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
-  nav.site .links a:hover { color: var(--gold); }
-  @media (max-width: 720px) { nav.site .links { display: none; } }
-
-  /* Buttons */
-  .btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 22px; border-radius: 999px; font-family: "Inter", sans-serif; font-weight: 600; font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease, border-color 0.2s ease; cursor: pointer; border: 1px solid transparent; white-space: nowrap; }
-  .btn-primary { background: var(--gold); color: #2A1B0F; box-shadow: 0 8px 24px rgba(232,183,86,0.25); }
-  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 32px rgba(232,183,86,0.35); background: var(--gold-soft); }
-  .btn-coral { background: var(--coral); color: #2A0A11; box-shadow: 0 8px 24px rgba(255,126,148,0.30); }
-  .btn-coral:hover { transform: translateY(-2px); background: var(--coral-soft); box-shadow: 0 12px 32px rgba(255,126,148,0.40); }
-  .btn-ghost { background: transparent; color: var(--cream); border-color: rgba(245,239,230,0.25); }
-  .btn-ghost:hover { border-color: var(--coral); color: var(--coral-soft); }
-
-  /* Section heads */
-  section { padding: 80px 0; position: relative; }
-  .section-head { margin-bottom: 32px; display: flex; align-items: baseline; gap: 18px; flex-wrap: wrap; }
-  .section-head .number { font-family: "Caveat", cursive; color: var(--gold); font-size: 24px; }
-  .section-head h2 { font-family: "Fraunces", serif; font-weight: 500; font-size: clamp(32px, 4.5vw, 50px); line-height: 1.05; margin: 0; letter-spacing: -0.015em; color: var(--cream); }
-  .section-head h2 em { font-style: italic; color: var(--coral); }
-
-  /* Footer */
-  footer.site { border-top: 1px solid var(--line); padding: 70px 0 36px; margin-top: 40px; background: rgba(0,0,0,0.20); }
-  .footer-grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 40px; margin-bottom: 50px; }
-  @media (max-width: 760px) { .footer-grid { grid-template-columns: 1fr; gap: 32px; } }
-  footer .col h3 { font-family: "Inter", sans-serif; font-size: 11px; text-transform: uppercase; letter-spacing: 0.14em; color: var(--gold); margin: 0 0 16px; font-weight: 600; }
-  footer .col a { display: block; color: var(--muted); font-size: 14px; padding: 6px 0; transition: color 0.2s ease; }
-  footer .col a:hover { color: var(--coral); }
-  footer .col .note { color: rgba(177,162,204,0.6); font-size: 13px; padding: 6px 0; font-style: italic; }
-  .footer-brand { font-family: "Fraunces", serif; font-size: 22px; color: var(--cream); margin-bottom: 12px; }
-  .footer-brand-note { color: var(--muted); font-size: 14px; line-height: 1.6; max-width: 320px; margin-bottom: 18px; }
-  .footer-signature { font-family: "Caveat", cursive; font-size: 20px; color: var(--gold); margin: 0; line-height: 1.3; }
-  .footer-bottom { border-top: 1px solid var(--line); padding-top: 22px; color: var(--muted); font-size: 12px; letter-spacing: 0.04em; text-align: center; }
-
-  /* Reveal */
-  .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.8s ease, transform 0.8s ease; }
-  .reveal.in { opacity: 1; transform: none; }
-  .no-js .reveal { opacity: 1 !important; transform: none !important; }
-  .skip { position: absolute; left: 12px; top: -60px; z-index: 200; background: var(--gold, #e8b756); color: #160C24; font-weight: 700; padding: 10px 16px; border-radius: 4px; text-decoration: none; transition: top .15s; }
-  .skip:focus { top: 12px; outline: 2px solid #fff; outline-offset: 2px; }
-  a:focus-visible, button:focus-visible { outline: 2px solid var(--gold, #e8b756); outline-offset: 3px; border-radius: 3px; }
-  img { height: auto; }
-  @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } }
-
-  .genre-hero { padding: 70px 0 30px; text-align: center; }
-  .genre-hero .eyebrow { font-family: "Caveat", cursive; color: var(--coral); font-size: 22px; margin-bottom: 8px; }
-  .genre-hero h1 { font-family: "Fraunces", serif; font-weight: 600; font-size: clamp(34px, 5.5vw, 60px); line-height: 1.05; margin: 0 0 14px; letter-spacing: -0.02em; max-width: 820px; margin-left: auto; margin-right: auto; }
-  .genre-hero .deck { font-family: "Fraunces", serif; font-style: italic; font-weight: 300; font-size: clamp(18px, 2.2vw, 22px); line-height: 1.4; max-width: 680px; margin: 16px auto 0; color: var(--cream); opacity: 0.92; }
-  .genre-prose { max-width: 720px; margin: 0 auto; padding: 30px 0; }
-  .genre-prose h2 { font-family: "Fraunces", serif; font-weight: 500; font-size: 28px; color: var(--cream); margin: 36px 0 14px; letter-spacing: -0.01em; }
-  .genre-prose p { font-size: 17px; line-height: 1.75; color: rgba(245,239,230,0.88); margin: 0 0 16px; }
-  .feat-book { display: grid; grid-template-columns: 140px 1fr; gap: 28px; align-items: center; background: linear-gradient(160deg, var(--surface), var(--surface-2)); border: 1px solid var(--line); border-radius: 14px; padding: 26px; margin: 30px 0; }
-  @media (max-width: 600px) { .feat-book { grid-template-columns: 1fr; } .feat-book img { max-width: 200px; margin: 0 auto; } }
-  .feat-book img { width: 100%; aspect-ratio: 2/3; object-fit: cover; border-radius: 6px; box-shadow: var(--shadow); }
-  .feat-book h3 { font-family: "Fraunces", serif; font-weight: 600; font-size: 22px; margin: 0 0 8px; }
-  .feat-book .feat-eyebrow { font-family: "Caveat", cursive; color: var(--gold); font-size: 18px; margin-bottom: 4px; }
-  .feat-book p { font-size: 15px; line-height: 1.6; margin: 0 0 14px; color: rgba(245,239,230,0.82); }
-  .comp-list { list-style: none; padding: 0; max-width: 720px; margin: 0 auto; }
-  .comp-list li { padding: 18px 0; border-bottom: 1px solid var(--line); }
-  .comp-list li:last-child { border: none; }
-  .comp-author { font-family: "Fraunces", serif; font-weight: 600; font-size: 18px; }
-  .comp-books { font-family: "Fraunces", serif; font-style: italic; color: var(--coral); font-size: 15px; margin-bottom: 6px; }
-  .comp-note { font-size: 15px; line-height: 1.6; color: rgba(245,239,230,0.82); margin: 0; }
-
-  .quick { max-width: 720px; margin: 0 auto; font-size: 17px; line-height: 1.75; color: rgba(245,239,230,0.92); }
-  .quick a, .genre-prose a, .pick a.src, .also a { color: var(--gold); text-decoration: underline; text-underline-offset: 3px; }
-  .tbl-wrap { max-width: 960px; margin: 26px auto 0; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--line); border-radius: 12px; }
-  table.picks { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 14.5px; }
-  table.picks th { text-align: left; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); padding: 12px 14px; border-bottom: 1px solid var(--line); background: rgba(0,0,0,0.18); }
-  table.picks td { padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; color: rgba(245,239,230,0.88); }
-  table.picks tr:last-child td { border-bottom: none; }
-  table.picks td:first-child { font-family: "Fraunces", serif; font-weight: 600; font-size: 16px; color: var(--cream); }
-  table.picks td:first-child a { color: var(--coral-soft); }
-  .pick { max-width: 720px; margin: 0 auto; padding: 22px 0; border-bottom: 1px solid var(--line); }
-  .pick h3 { font-family: "Fraunces", serif; font-weight: 600; font-size: 22px; margin: 0 0 2px; }
-  .pick .by { font-family: "Fraunces", serif; font-style: italic; color: var(--coral); font-size: 15px; margin-bottom: 10px; }
-  .pick dl { display: grid; grid-template-columns: 130px 1fr; gap: 6px 16px; margin: 0; font-size: 15px; line-height: 1.55; }
-  .pick dt { color: var(--muted); font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; padding-top: 3px; }
-  .pick dd { margin: 0; color: rgba(245,239,230,0.9); }
-  @media (max-width: 560px) { .pick dl { grid-template-columns: 1fr; gap: 0; } .pick dd { margin-bottom: 8px; } }
-  .also { max-width: 720px; margin: 0 auto; padding-left: 20px; font-size: 15.5px; line-height: 1.8; color: rgba(245,239,230,0.88); }
-  .more-guides { max-width: 720px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 10px; }
-  .more-guides a { border: 1px solid rgba(245,239,230,0.25); border-radius: 999px; padding: 9px 16px; font-size: 13px; letter-spacing: 0.04em; }
-  .more-guides a:hover { border-color: var(--coral); color: var(--coral-soft); }
-  .feat-book .btn { white-space: normal; text-align: left; }
-  .feat-book > div { min-width: 0; }
-  .pick .take p { font-size: 16.5px; line-height: 1.75; color: rgba(245,239,230,0.88); margin: 0 0 14px; }
-  .jump { max-width: 720px; margin: 22px auto 0; display: flex; flex-wrap: wrap; gap: 8px; }
-  .jump span { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); align-self: center; margin-right: 4px; }
-  .jump a { border: 1px solid rgba(245,239,230,0.22); border-radius: 999px; padding: 6px 13px; font-size: 13px; }
-  .jump a:hover { border-color: var(--coral); color: var(--coral-soft); }
-  .faq { max-width: 720px; margin: 0 auto; }
-  .faq h3 { font-family: "Fraunces", serif; font-weight: 600; font-size: 19px; margin: 22px 0 6px; }
-  .faq p { font-size: 16.5px; line-height: 1.7; color: rgba(245,239,230,0.88); margin: 0; }
-  .updated { text-align: center; color: var(--muted); font-size: 12.5px; letter-spacing: 0.06em; margin-top: 14px; }
-  .g-intro { max-width: 720px; margin: 0 auto; }
-  .g-intro p { font-size: 17.5px; line-height: 1.75; color: rgba(245,239,230,0.92); margin: 0 0 16px; }
-  .g-sec { max-width: 720px; margin: 0 auto; }
-  .g-sec h2 { font-family: "Fraunces", serif; font-weight: 500; font-size: clamp(26px, 4vw, 34px); margin: 0 0 10px; }
-  .g-sec > p { font-size: 17px; line-height: 1.75; color: rgba(245,239,230,0.9); margin: 0 0 14px; }
-  .pick h3 .n { color: var(--gold); font-size: 15px; font-family: "Inter", sans-serif; font-weight: 600; margin-right: 8px; }
-  .pick .more { font-size: 13.5px; margin-top: 2px; }
-  .pick .more a { color: var(--gold); text-decoration: underline; text-underline-offset: 3px; }
-  .pick.own { display: grid; grid-template-columns: 110px 1fr; gap: 20px; align-items: start; }
-  .pick.own img { width: 110px; height: auto; border-radius: 6px; box-shadow: 0 10px 26px rgba(0,0,0,0.45); }
-  .pick.own > div { min-width: 0; }
-  @media (max-width: 520px) { .pick.own { grid-template-columns: 76px 1fr; gap: 14px; } .pick.own img { width: 76px; } }
-</style>
+<!-- Fonts: Oswald (display), Inter (body), JetBrains Mono (metadata). Non-blocking. -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Oswald:wght@600;700&display=swap" />
+<noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Oswald:wght@600;700&display=swap" rel="stylesheet" /></noscript>
+<link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <nav class="site" aria-label="Primary">
   <div class="container row">
     <a class="brand" href="index.html" aria-label="Alex Savage — home">
-      <span class="mark"><img src="assets/alex-savage-mark.svg" alt="" width="44" height="44" /></span>
+      <span class="mark"><img src="assets/alex-savage-mark.svg" alt="" width="34" height="34" /></span>
       <span>Alex&nbsp;Savage</span>
     </a>
     <div class="links">
-      <a href="index.html#books">Books</a>
-      <a href="reading-order.html" style="color: var(--gold);">Reading Order</a>
-      <a href="https://dl.bookfunnel.com/vhv0c6fvo0" target="_blank" rel="noopener" style="color: var(--gold);">Free Book</a>
-      <a href="index.html#about">About</a>
+      <a href="index.html#matcher">Start Here</a>
+      <a href="index.html#series-grid">Series</a>
+      <a href="reading-order.html">Reading Order</a>
+      <a class="nav-accent" href="https://dl.bookfunnel.com/vhv0c6fvo0" target="_blank" rel="noopener">Free Book</a>
       <a href="patreon.html">Patreon</a>
-        </div>
+    </div>
+    <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">☰</button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="index.html#matcher">Start Here</a>
+    <a href="index.html#series-grid">Series</a>
+    <a href="reading-order.html">Reading Order</a>
+    <a class="nav-accent" href="https://dl.bookfunnel.com/vhv0c6fvo0" target="_blank" rel="noopener">Free Book</a>
+    <a href="patreon.html">Patreon</a>
   </div>
 </nav>
 <main id="main">
@@ -607,7 +470,7 @@
       </div>
     </div>
     <div class="pick own reveal" id="spacecats-are-easy">
-      <a href="spacecats-are-easy-1.html"><img src="assets/covers/sc1.jpg" alt="Spacecats Are Easy cover" loading="lazy" width="800" height="1280" /></a>
+      <a href="spacecats-are-easy-1.html"><img src="assets/covers/sc1.jpg?v=2" alt="Spacecats Are Easy cover" loading="lazy" width="800" height="1280" /></a>
       <div>
         <h3><span class="n">15</span><a href="spacecats-are-easy-1.html">Spacecats Are Easy</a></h3>
         <div class="by">Alex Savage · 2, ongoing · start with Spacecats Are Easy</div>
@@ -659,44 +522,56 @@
 </section>
 
 </main>
-<footer class="site">
+<footer class="site" id="contact">
   <div class="container">
     <div class="footer-grid">
       <div class="col">
         <div class="footer-brand">Alex Savage</div>
-        <div class="footer-brand-note">Action haremlit. Overpowered men who&rsquo;d rather keep their heads down, the trouble that won&rsquo;t let them, and the women who refuse to let any of them disappear quietly.</div>
+        <p class="footer-brand-note">Action haremlit. Overpowered men who&rsquo;d rather keep their heads down, the trouble that won&rsquo;t let them, and the women who refuse to let any of them disappear quietly.</p>
         <p class="footer-signature">— Pen name. Kept that way on purpose.</p>
       </div>
+
       <div class="col">
         <h3>Read</h3>
-        <a href="index.html#books">All Books</a>
+        <a href="index.html#matcher">Start Here</a>
         <a href="reading-order.html">Reading Order</a>
         <a href="https://links.alexsavageauthor.com/author" target="_blank" rel="noopener">Amazon Author Page</a>
-        <a href="https://harem-lit.com" target="_blank" rel="noopener">harem-lit.com</a>
         <a href="https://www.audible.com/author/Alex-Savage/B0GHNM9MHZ" target="_blank" rel="noopener">Audiobooks on Audible</a>
-        <a href="haremlit-books.html">Guide: haremlit books</a>
-        <a href="harem-litrpg.html">Guide: harem LitRPG</a>
-        <a href="action-haremlit.html">Guide: action haremlit</a>
-        <a href="magic-academy-haremlit.html">Guide: magic academy haremlit</a>
-        <a href="single-dad-litrpg.html">Guide: single-dad LitRPG</a>
-        <a href="system-apocalypse-haremlit.html">Guide: system apocalypse</a>
-        <a href="healer-litrpg.html">Guide: healer LitRPG</a>
-        <a href="slice-of-life-harem-litrpg.html">Guide: slice of life harem</a>
-        <a href="isekai-harem.html">Guide: isekai harem</a>
-        <a href="monster-girl-harem.html">Guide: monster girl harem</a>
-        <a href="urban-fantasy-harem.html">Guide: urban fantasy harem</a>
-        <a href="books-like-dungeon-diving-101.html">Books like Dungeon Diving 101</a>
+        <a class="footer-accent" href="https://harem-lit.com" target="_blank" rel="noopener">harem-lit.com — the genre hub ↗</a>
       </div>
+
       <div class="col">
         <h3>Follow</h3>
-        <a href="https://www.facebook.com/profile.php?id=61586221805384" rel="me noopener" target="_blank">Facebook</a>
         <a href="https://www.goodreads.com/author/show/55644579.Alex_Savage" rel="me noopener" target="_blank">Follow on Goodreads</a>
+        <a href="https://www.facebook.com/profile.php?id=61586221805384" rel="me noopener" target="_blank">Facebook</a>
         <a href="https://www.instagram.com/alex_savageauthor" rel="me noopener" target="_blank">Instagram</a>
         <a href="https://www.patreon.com/c/SavageryandCo" rel="me noopener" target="_blank">Patreon · Savagery &amp; Co.</a>
         <a href="mailto:alex@alexsavageauthor.com">alex@alexsavageauthor.com</a>
       </div>
     </div>
-    <div class="footer-bottom">© 2026 Alex Savage. All rights reserved. · <a href="privacy.html" style="color: inherit; text-decoration: underline;">Privacy</a></div>
+
+    <div class="footer-guides">
+      <span class="footer-guides-label">Reader&rsquo;s Guides to Haremlit</span>
+      <div class="footer-guides-links">
+        <a href="haremlit-books.html">Haremlit: where to start</a>
+        <a href="harem-litrpg.html">Harem LitRPG</a>
+        <a href="magic-academy-haremlit.html">Harem academy books</a>
+        <a href="books-like-dungeon-diving-101.html">Books like Dungeon Diving 101</a>
+        <a href="slice-of-life-harem-litrpg.html">Slice of life harem LitRPG</a>
+        <a href="isekai-harem.html">Isekai harem</a>
+        <a href="monster-girl-harem.html">Monster girl harem</a>
+        <a href="urban-fantasy-harem.html">Urban fantasy harem</a>
+        <a href="action-haremlit.html">Action harem fantasy</a>
+        <a href="system-apocalypse-haremlit.html">System apocalypse harem</a>
+        <a href="single-dad-litrpg.html">Single-dad LitRPG</a>
+        <a href="healer-litrpg.html">Healer LitRPG</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Alex Savage. All rights reserved.</span>
+      <a href="privacy.html">Privacy</a>
+    </div>
   </div>
 </footer>
 <script>
