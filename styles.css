@@ -2658,3 +2658,13 @@ nav.jump > span {
 .tbl-wrap table.picks td:first-child a:hover {
   color: var(--text-primary);
 }
+
+
+/* Guide comparison tables on phones: show Series, Books and the deciding column; author and first book are in each entry below */
+@media (max-width: 600px) {
+  .tbl-wrap table.picks { min-width: 0; }
+  .tbl-wrap table.picks th:nth-child(2), .tbl-wrap table.picks td:nth-child(2),
+  .tbl-wrap table.picks th:nth-child(3), .tbl-wrap table.picks td:nth-child(3) { display: none; }
+  .tbl-wrap table.picks th, .tbl-wrap table.picks td { padding: 11px 10px; }
+}
+.g-sec p.free-note { color: var(--text-muted); font-size: 0.95em; }
