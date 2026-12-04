@@ -1236,27 +1236,9 @@ footer.site .col a.footer-accent {
 }
 
 /* ==========================================================================
-   Legacy Token Bridge & Secondary Page Templates (Pass 2)
+   Secondary Page Templates (Pass 2 & Follow-up)
    Series pages, Book pages, Reading Order, Reader's Guides, Patreon, Utility
    ========================================================================== */
-
-:root {
-  /* Map legacy inline variable references to Pulp Editorial Dark */
-  --bg: var(--bg-primary);
-  --bg-2: var(--bg-primary);
-  --surface: var(--bg-surface);
-  --surface-2: var(--bg-hover);
-  --line: var(--border-subtle);
-  --gold: var(--accent-secondary);
-  --gold-soft: var(--accent-secondary);
-  --coral: var(--accent-primary);
-  --coral-soft: var(--accent-hover);
-  --cream: var(--text-primary);
-  --ivory: var(--text-primary);
-  --muted: var(--text-secondary);
-  --midnight: var(--bg-primary);
-  --radius: var(--radius-md);
-}
 
 /* Reveal safety: always visible */
 .reveal {
@@ -1287,13 +1269,13 @@ footer.site .col a.footer-accent {
 .btn-coral,
 .btn-audible {
   background-color: transparent;
-  border-color: var(--accent-secondary);
-  color: var(--accent-secondary);
+  border-color: var(--border-strong);
+  color: var(--text-primary);
 }
 .btn-coral:hover,
 .btn-audible:hover {
-  background-color: rgba(212, 163, 89, 0.12);
-  color: var(--text-primary);
+  background-color: var(--bg-hover);
+  border-color: var(--text-secondary);
 }
 
 .btn-ghost {
@@ -1745,16 +1727,161 @@ main > section {
   color: var(--text-secondary);
   line-height: 1.75;
 }
-.next-book {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
+.preorder-grid {
+  display: grid;
+  grid-template-columns: 1fr;
   gap: 20px;
+}
+
+.preorder-badge,
+.ku-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
   background-color: var(--bg-surface);
   border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  color: var(--accent-secondary);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+.preorder-badge strong,
+.ku-badge strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+p.formats {
+  margin: 18px 0 0;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.05em;
+  line-height: 1.7;
+  color: var(--text-secondary);
+}
+p.formats a {
+  color: var(--accent-secondary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+p.formats a:hover {
+  color: var(--text-primary);
+}
+
+.book-rating,
+.book-hero p.rating {
+  margin: -6px 0 16px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.05em;
+  color: var(--accent-secondary);
+}
+
+.next-book {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr);
+  gap: 24px;
+  align-items: center;
+  max-width: 720px;
+  margin: 0 auto;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
   border-radius: var(--radius-md);
   padding: 24px 28px;
+}
+@media (max-width: 560px) {
+  .next-book {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 20px;
+  }
+  .next-book img {
+    width: 140px;
+  }
+}
+.next-book img {
+  width: 120px;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+}
+.next-book-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent-secondary);
+  margin: 0 0 6px;
+}
+.next-book h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 26px;
+  line-height: 1.1;
+  text-transform: uppercase;
+  color: var(--text-primary);
+  margin: 0 0 8px;
+}
+.next-book p:not(.next-book-eyebrow) {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  margin: 0 0 16px;
+  max-width: 60ch;
+}
+.next-book .actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.book-back-note {
+  text-align: center;
+  margin: 22px 0 0;
+  font-size: 15px;
+  color: var(--text-secondary);
+}
+.book-back-note a {
+  color: var(--accent-secondary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.book-back-note a:hover {
+  color: var(--text-primary);
+}
+
+.series-callout {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 32px 28px;
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto;
+}
+.series-callout-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent-secondary);
+  margin: 0 0 12px;
+}
+.series-callout p:not(.series-callout-eyebrow) {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  margin: 0 auto 22px;
+  max-width: 58ch;
 }
 
 /* ───────── Reader's Guide Pages (12 SEO Guides) ───────── */
