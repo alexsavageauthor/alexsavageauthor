@@ -2081,6 +2081,18 @@ p.formats a:hover {
   color: var(--text-secondary);
   margin: 0 0 16px;
 }
+.g-intro p:first-child {
+  font-size: 17px;
+  color: var(--text-primary);
+}
+.g-intro p + p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  padding-top: 12px;
+  border-top: 1px solid var(--border-subtle);
+  margin-bottom: 0;
+}
 .g-intro a,
 .genre-prose a,
 .g-sec a:not(.btn) {
@@ -2164,8 +2176,15 @@ nav.jump a:hover {
   margin: 0 0 16px;
 }
 .g-sec p.free-note {
-  color: var(--text-muted);
-  font-size: 0.95em;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-left: 2px solid var(--accent-secondary);
+  border-radius: var(--radius-sm);
+  padding: 12px 16px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  margin: 16px 0 8px;
 }
 
 /* Comparison table */
@@ -2215,6 +2234,8 @@ nav.jump a:hover {
   font-weight: 500;
 }
 .tbl-wrap table.picks td:first-child a {
+  display: inline-block;
+  padding: 3px 0;
   color: var(--accent-secondary);
   font-weight: 600;
   text-decoration: underline;
@@ -2223,15 +2244,27 @@ nav.jump a:hover {
 .tbl-wrap table.picks td:first-child a:hover {
   color: var(--text-primary);
 }
+.tbl-wrap table.picks td:last-child {
+  overflow-wrap: break-word;
+  line-height: 1.5;
+}
+@media (min-width: 601px) {
+  .tbl-wrap table.picks td:nth-child(4) {
+    white-space: nowrap;
+  }
+}
 @media (max-width: 600px) {
-  .tbl-wrap table.picks { min-width: 0; }
+  .tbl-wrap table.picks { min-width: 0; width: 100%; }
   .tbl-wrap table.picks th:nth-child(2), .tbl-wrap table.picks td:nth-child(2),
   .tbl-wrap table.picks th:nth-child(3), .tbl-wrap table.picks td:nth-child(3) { display: none; }
   .tbl-wrap table.picks th, .tbl-wrap table.picks td { padding: 11px 10px; }
+  .tbl-wrap table.picks td:first-child { min-width: 108px; }
+  .tbl-wrap table.picks td:last-child { overflow-wrap: break-word; }
 }
 @media (max-width: 360px) {
   .tbl-wrap table.picks { font-size: 13px; }
   .tbl-wrap table.picks th, .tbl-wrap table.picks td { padding: 10px 7px; overflow-wrap: anywhere; }
+  .tbl-wrap table.picks td:first-child { min-width: 92px; }
 }
 
 /* Numbered guide entries (.container > .pick) */
