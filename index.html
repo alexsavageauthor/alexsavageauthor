@@ -42,8 +42,6 @@
 
 <link rel="stylesheet" href="styles.css" />
 
-<!-- Privacy-friendly analytics by Plausible -->
-<script defer data-domain="alexsavageauthor.com" src="https://plausible.io/js/script.js"></script>
 
 <meta name="referrer" content="strict-origin-when-cross-origin" />
 
@@ -859,7 +857,6 @@
         if (d && d.success) {
           f.style.display = 'none';
           c.classList.add('show');
-          if (window.plausible) { try { window.plausible('Newsletter Signup'); } catch (e) {} }
         } else { fail(); }
       }).catch(fail);
     });
