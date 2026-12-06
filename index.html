@@ -7,7 +7,6 @@
 <title>Alex Savage — Action Haremlit &amp; LitRPG Author</title>
 <meta name="description" content="Action haremlit and LitRPG by Alex Savage. Choose a series, find the reading order or get a free Ravenwick Academy story." />
 <meta name="author" content="Alex Savage" />
-<meta name="keywords" content="Alex Savage, action haremlit, Undercover Archmage, Ravenwick Academy, Null mage, WarMage of Arkley, harem fantasy, magic academy haremlit, LitRPG, System apocalypse, single dad LitRPG, Monster Girl Sheriff, Spacecats Are Easy, Stone Cold Archmage, Dark Age Academy, Hell's Half-Acre, small town harem litrpg, monster girl harem, monster girl romance, Chirurgeon, Hambledon Free Company, isekai haremlit, progression fantasy, Savagery and Co" />
 
 <link rel="canonical" href="https://alexsavageauthor.com/" />
 
@@ -73,6 +72,13 @@
         "https://www.patreon.com/c/SavageryandCo",
         "https://harem-lit.com/"
       ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://alexsavageauthor.com/#website",
+      "url": "https://alexsavageauthor.com/",
+      "name": "Alex Savage",
+      "publisher": { "@id": "https://alexsavageauthor.com/#author" }
     },
     {
       "@type": "BookSeries",
@@ -585,7 +591,7 @@
 
     </div>
 
-    <div class="matcher-footer-note">
+    <div class="matcher-footer-note" id="matcher-footer-note" hidden>
       <span>Looking for book-by-book lists, Audible editions, or German &amp; Spanish translations?</span>
       <a class="btn btn-secondary" href="reading-order.html">View Full Reading Order →</a>
     </div>
@@ -774,6 +780,7 @@
     var buttons = Array.prototype.slice.call(filterBar.querySelectorAll('.filter-btn'));
     var cards = Array.prototype.slice.call(grid.querySelectorAll('article.series-card'));
     var companion = document.getElementById('series-companion-card');
+    var footerNote = document.getElementById('matcher-footer-note');
 
     function applyFilter(vibe) {
       var visibleCount = 0;
@@ -785,6 +792,7 @@
       });
 
       if (companion) companion.hidden = (vibe !== 'all');
+      if (footerNote) footerNote.hidden = (vibe === 'all');
       grid.classList.toggle('is-single', visibleCount === 1);
 
       buttons.forEach(function (btn) {
