@@ -1644,8 +1644,10 @@ main > section {
 }
 
 .series-prose {
-  max-width: 65ch;
   padding: 16px 0 32px;
+}
+.series-prose > * {
+  max-width: 65ch;
 }
 .series-prose h2 {
   font-family: var(--font-display);
@@ -2645,4 +2647,49 @@ nav.jump a:hover {
   color: var(--accent-secondary);
   text-decoration: underline;
   text-underline-offset: 3px;
+}
+
+/* ───────── Imprint Craft: Cover Hover & Companion Grid Card ───────── */
+.hero-cover-link img,
+.series-cover-wrap img,
+.ro-pick-cover img {
+  transition: transform 0.22s ease;
+}
+.hero-cover-link:hover img,
+.series-cover-wrap:hover img,
+.ro-pick-card:hover .ro-pick-cover img {
+  transform: scale(1.02);
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-cover-link img,
+  .series-cover-wrap img,
+  .ro-pick-cover img {
+    transition: none;
+  }
+  .hero-cover-link:hover img,
+  .series-cover-wrap:hover img,
+  .ro-pick-card:hover .ro-pick-cover img {
+    transform: none;
+  }
+}
+
+.series-card:hover {
+  background-color: var(--bg-hover);
+  border-color: var(--border-strong);
+}
+
+.series-card-companion {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: var(--bg-primary);
+  border: 1px dashed var(--border-strong);
+  padding: 28px;
+}
+.series-card-companion:hover {
+  background-color: var(--bg-surface);
+  border-color: var(--accent-secondary);
+}
+.series-card-companion .series-hook {
+  color: var(--text-secondary);
 }

@@ -456,9 +456,9 @@
           <p class="series-genres">Black Ops · Magic Academy · Action Haremlit</p>
           <div class="series-actions">
             <a class="btn btn-primary" href="https://links.alexsavageauthor.com/ua1" target="_blank" rel="noopener">Read Book 1 on Amazon</a>
-            <a class="btn btn-secondary" href="https://links.alexsavageauthor.com/ua1?format=audible" target="_blank" rel="noopener">Listen on Audible</a>
             <a class="btn btn-secondary" href="ravenwick-academy.html">Series Details →</a>
             <a class="series-book-link" href="undercover-archmage.html">About Book 1 →</a>
+            <a class="series-book-link" href="https://links.alexsavageauthor.com/ua1?format=audible" target="_blank" rel="noopener">Listen on Audible</a>
           </div>
         </div>
       </article>
@@ -572,6 +572,16 @@
           </div>
         </div>
       </article>
+
+      <!-- Companion Index Card (balances 2-column grid on All 7 Series view) -->
+      <div class="series-card series-card-companion" id="series-companion-card">
+        <p class="series-meta-line">Complete Index · Audio &amp; Translations</p>
+        <h3 class="series-title">Full Reading Order</h3>
+        <p class="series-hook">Looking for book-by-book lists, Audible editions, or German &amp; Spanish translations?</p>
+        <div class="series-actions">
+          <a class="btn btn-brass" href="reading-order.html">View Full Reading Order →</a>
+        </div>
+      </div>
 
     </div>
 
@@ -762,7 +772,8 @@
     if (!filterBar || !grid) return;
 
     var buttons = Array.prototype.slice.call(filterBar.querySelectorAll('.filter-btn'));
-    var cards = Array.prototype.slice.call(grid.querySelectorAll('.series-card'));
+    var cards = Array.prototype.slice.call(grid.querySelectorAll('article.series-card'));
+    var companion = document.getElementById('series-companion-card');
 
     function applyFilter(vibe) {
       var visibleCount = 0;
@@ -773,6 +784,7 @@
         if (match) visibleCount++;
       });
 
+      if (companion) companion.hidden = (vibe !== 'all');
       grid.classList.toggle('is-single', visibleCount === 1);
 
       buttons.forEach(function (btn) {
