@@ -2738,3 +2738,26 @@ nav.jump a:hover {
 @media (max-width: 600px) {
   .book-hero .info-col > .preorder-badge { align-self: flex-start; }
 }
+
+/* ---- Analytics cookie box (consent.js) ---- */
+.as-cookie {
+  position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 900;
+  max-width: 420px; margin-left: auto;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px;
+  padding: 12px 14px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--accent-secondary);
+  border-radius: var(--radius-sm, 2px);
+  color: var(--text-primary);
+  font-family: var(--font-body); font-size: 14px; line-height: 1.45;
+}
+.as-cookie p { margin: 0; flex: 1 1 200px; }
+.as-cookie a { color: var(--accent-secondary); text-decoration: underline; }
+.as-cookie-btns { display: flex; gap: 8px; }
+.as-cookie button {
+  min-height: 44px; padding: 8px 16px; cursor: pointer;
+  font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase;
+  background: transparent; color: var(--text-primary);
+  border: 1px solid var(--border-strong); border-radius: var(--radius-sm, 2px);
+}
+.as-cookie button.as-cookie-yes { background-color: var(--accent-secondary); border-color: var(--accent-secondary); color: #121214; }
