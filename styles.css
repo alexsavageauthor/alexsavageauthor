@@ -24,7 +24,7 @@
   --accent-secondary: #D4A359; /* Warm brass — secondary Free Book / KU badges */
 
   /* Type stacks */
-  --font-display: "Oswald", "Arial Narrow", Impact, sans-serif;
+  --font-display: "Oswald", "Oswald Fallback", "Arial Narrow", Impact, sans-serif;
   --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
@@ -2692,4 +2692,49 @@ nav.jump a:hover {
 }
 .series-card-companion .series-hook {
   color: var(--text-secondary);
+}
+
+/* ---- Covers keep their own shape (14 Dec 2026) ----
+   The catalogue now mixes three cover shapes: 5:8 (Kindle 1600x2560), 2:3 and the
+   wider Ravenwick art. Forcing every cover into a 2:3 box cropped the author name off
+   the top of the 5:8 covers and the sides off the Ravenwick ones. Each cover now shows
+   whole, at its own ratio (the width/height attributes on each <img> reserve the space). */
+.book-cover,
+.ro-pick-cover img,
+.ro-series-thumb img,
+.series-reading-card .rc-cover img,
+.book-hero .cover-col img,
+.next-book img,
+.container > .pick.own img,
+.feat-book img {
+  aspect-ratio: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+/* ---- Phones: buy button on the first screen of book pages (14 Dec 2026) ----
+   The cover is smaller and the button row moves up to sit straight under the title,
+   ahead of the blurb, rating and tags. Desktop and tablet are unchanged. */
+@media (max-width: 600px) {
+  .book-hero { gap: 20px; padding-top: 24px; }
+  .book-hero .cover-col { max-width: 170px; }
+  .book-hero .info-col { display: flex; flex-direction: column; }
+  .book-hero .info-col > * { order: 3; }
+  .book-hero .info-col > .eyebrow,
+  .book-hero .info-col > h1 { order: 0; }
+  .book-hero .info-col > div[style*="display: flex"],
+  .book-hero .info-col > .actions,
+  .book-hero .info-col > .cta-row { order: 1; margin: 4px 0 6px; }
+  .book-hero .info-col > p.formats { order: 2; margin-bottom: 18px; }
+}
+
+/* Fallback for the Oswald headings, narrowed to Oswald's width, so a title does not
+   re-wrap (and push the page down) when the web font arrives. */
+@font-face {
+  font-family: "Oswald Fallback";
+  src: local("Arial Bold"), local("Arial"), local("Liberation Sans Bold"), local("Liberation Sans"), local("Roboto Bold"), local("Roboto"), local("Helvetica Neue Bold"), local("Helvetica Neue");
+  size-adjust: 80%;
+}
+@media (max-width: 600px) {
+  .book-hero .info-col > .preorder-badge { align-self: flex-start; }
 }
