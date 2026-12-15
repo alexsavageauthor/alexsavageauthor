@@ -16,7 +16,7 @@
   /* Typography */
   --text-primary: #F2EFE9;     /* Warm bone — headings and primary copy */
   --text-secondary: #A8A49E;   /* Muted stone — blurbs and descriptions */
-  --text-muted: #726F6A;       /* Monospace metadata, book counts, KU status */
+  --text-muted: #A09B93;       /* Monospace metadata, book counts, KU status */
 
   /* Accent (Strictly reserved for primary conversion CTAs & active states) */
   --accent-primary: #E05A2B;   /* Punchy burnt blood-orange — Amazon/KU CTAs */
@@ -2742,7 +2742,7 @@ nav.jump a:hover {
 /* ---- Analytics cookie box (consent.js) ---- */
 .as-cookie {
   position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 900;
-  max-width: 420px; margin-left: auto;
+  max-width: 420px; margin-right: auto;
   display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px;
   padding: 12px 14px;
   background-color: var(--bg-surface);
