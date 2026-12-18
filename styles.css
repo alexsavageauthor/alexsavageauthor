@@ -2742,12 +2742,13 @@ nav.jump a:hover {
 /* ---- Analytics cookie box (consent.js) ---- */
 .as-cookie {
   position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 900;
-  max-width: 420px; margin-right: auto;
+  max-width: 420px; margin-left: auto;
   display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px;
   padding: 12px 14px;
   background-color: var(--bg-surface);
   border: 1px solid var(--accent-secondary);
   border-radius: var(--radius-sm, 2px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
   color: var(--text-primary);
   font-family: var(--font-body); font-size: 14px; line-height: 1.45;
 }
