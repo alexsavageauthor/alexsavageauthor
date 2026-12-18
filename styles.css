@@ -2762,3 +2762,63 @@ nav.jump a:hover {
   border: 1px solid var(--border-strong); border-radius: var(--radius-sm, 2px);
 }
 .as-cookie button.as-cookie-yes { background-color: var(--accent-secondary); border-color: var(--accent-secondary); color: #121214; }
+
+/* ---- Reader's Guides Hub (/guides.html) ---- */
+.guides-hub-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+@media (max-width: 760px) {
+  .guides-hub-grid { grid-template-columns: 1fr; }
+}
+.guide-hub-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 24px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.guide-hub-card:hover {
+  border-color: var(--accent-secondary);
+  transform: translateY(-2px);
+}
+.guide-hub-kicker {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent-secondary);
+  margin-bottom: 8px;
+}
+.guide-hub-card h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 1.15;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  color: var(--text-primary);
+  margin: 0 0 8px;
+}
+.guide-hub-card p {
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--text-secondary);
+  margin: 0;
+}
+.guide-hub-cta {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-primary);
+  margin-top: 4px;
+}
+.guide-hub-card:hover .guide-hub-cta { color: var(--accent-hover); }
