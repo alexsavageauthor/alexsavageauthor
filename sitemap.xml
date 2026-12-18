@@ -4,7 +4,7 @@
 
   <url>
     <loc>https://alexsavageauthor.com/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -57,7 +57,7 @@
 
   <url>
     <loc>https://alexsavageauthor.com/bourbon-and-brimstone.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -69,7 +69,7 @@
   <!-- Individual book pages -->
   <url>
     <loc>https://alexsavageauthor.com/accidental-succubus-wrangler.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -245,12 +245,22 @@
   </url>
   <url>
     <loc>https://alexsavageauthor.com/accidental-succubus-wrangler-2.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://alexsavageauthor.com/assets/covers/asw2.jpg</image:loc>
       <image:title>Accidental Succubus Wrangler 2 — Bourbon &amp; Brimstone Book 2</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://alexsavageauthor.com/accidental-succubus-wrangler-3.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://alexsavageauthor.com/assets/covers/asw3.jpg</image:loc>
+      <image:title>Accidental Succubus Wrangler 3 — Bourbon &amp; Brimstone Book 3</image:title>
     </image:image>
   </url>
 
@@ -301,7 +311,7 @@
 
   <url>
     <loc>https://alexsavageauthor.com/reading-order.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
