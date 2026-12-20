@@ -550,8 +550,11 @@ gtag('js', new Date());
         .bar-sub { font-size: 0.8rem; line-height: 1.3; }
         .shop-bar img { display: none; }
         .bar-title { font-size: 0.98rem; }
-        .shop-bar .btn-shop { padding: 11px 20px; }
+        .shop-bar .bar-actions { gap: 6px; }
+        .shop-bar .btn-shop { padding: 10px 14px; font-size: 0.9rem; }
       }
+      .shop-bar .bar-actions { display: flex; gap: 8px; flex-shrink: 0; }
+      .shop-bar .btn-shop-audio { background: transparent; color: var(--gold-bright); border: 1.5px solid var(--gold); }
       @media (prefers-reduced-motion: reduce) {
         html { scroll-behavior: auto; }
         .btn-shop { transition: none; }
@@ -808,7 +811,10 @@ gtag('js', new Date());
           <div class="bar-title">Undercover Archmage</div>
           <div class="bar-sub">Ebook $0.00 with Kindle Unlimited <span>· Audiobook $0.99 on Audible</span></div>
         </div>
-        <a class="btn-shop" href="https://www.amazon.com/dp/B0GHJ59SCV" target="_blank" rel="noopener">Read or Listen</a>
+        <div class="bar-actions">
+          <a class="btn-shop" href="https://www.amazon.com/dp/B0GHJ59SCV" target="_blank" rel="noopener">Read</a>
+          <a class="btn-shop btn-shop-audio" href="https://links.alexsavageauthor.com/ua1?format=audible" target="_blank" rel="noopener">Listen</a>
+        </div>
       </div>
     </div>
     <!-- Unified cookie consent banner (ads + analytics) for UK visitors only, until they choose.
