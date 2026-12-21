@@ -2755,7 +2755,7 @@ nav.jump a:hover {
   color: var(--text-secondary);
   line-height: 1.65;
 }
-.utility-page a {
+.utility-page a:not(.btn) {
   color: var(--accent-secondary);
   text-decoration: underline;
   text-underline-offset: 3px;
