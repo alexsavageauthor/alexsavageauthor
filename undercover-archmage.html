@@ -165,7 +165,7 @@ gtag('js', new Date());
         --panel-edge: #3a2358;
         --ink: #f4ecdc;
         --ink-soft: #cfc3ae;
-        --ink-faint: #9d8fb2;
+        --ink-faint: #c2b6d4;
         --gold: #e3b34e;
         --gold-bright: #f5cd6d;
         --gold-deep: #b9822c;
@@ -177,6 +177,7 @@ gtag('js', new Date());
       html { scroll-behavior: smooth; }
       body {
         margin: 0;
+        background-color: var(--bg);
         background:
           radial-gradient(1100px 500px at 85% -80px, rgba(139, 92, 246, 0.20), transparent 60%),
           radial-gradient(800px 420px at -10% 30%, rgba(226, 96, 127, 0.08), transparent 55%),
@@ -194,7 +195,7 @@ gtag('js', new Date());
       .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
 
       /* ---------- Hero ---------- */
-      .hero { padding: 44px 0 30px; }
+      .hero { padding: 28px 0 24px; }
       .hero-grid {
         display: grid;
         grid-template-columns: 340px 1fr;
@@ -239,7 +240,7 @@ gtag('js', new Date());
       h1 {
         font-family: "Playfair Display", Georgia, serif;
         font-weight: 900;
-        font-size: clamp(2.5rem, 6vw, 4.3rem);
+        font-size: clamp(2.3rem, 5vw, 3.65rem);
         line-height: 1.02;
         margin: 0 0 6px;
       }
@@ -249,17 +250,17 @@ gtag('js', new Date());
         font-weight: 500;
         font-size: clamp(1.15rem, 2.6vw, 1.5rem);
         color: var(--ink-soft);
-        margin: 0 0 22px;
+        margin: 0 0 12px;
       }
-      .byline { color: var(--ink-faint); margin: 0 0 26px; }
+      .byline { color: var(--ink-faint); margin: 0 0 16px; }
       .byline strong { color: var(--ink); font-weight: 600; }
 
       .hook {
         font-family: "Playfair Display", Georgia, serif;
         font-weight: 700;
-        font-size: clamp(1.7rem, 4.2vw, 2.6rem);
+        font-size: clamp(1.55rem, 3.6vw, 2.25rem);
         line-height: 1.15;
-        margin: 0 0 10px;
+        margin: 0 0 8px;
       }
       .hook .gold { color: var(--gold-bright); }
       .subhook {
@@ -267,7 +268,7 @@ gtag('js', new Date());
         font-style: italic;
         font-size: clamp(1.05rem, 2.4vw, 1.3rem);
         color: var(--ink-soft);
-        margin: 0 0 26px;
+        margin: 0 0 16px;
         max-width: 34em;
       }
 
@@ -276,7 +277,7 @@ gtag('js', new Date());
         flex-wrap: wrap;
         gap: 10px 28px;
         align-items: center;
-        margin: 0 0 26px;
+        margin: 0 0 18px;
       }
       .rating { display: flex; align-items: center; gap: 9px; }
       .stars { color: var(--gold); font-size: 1.05rem; letter-spacing: 2px; line-height: 1; }
@@ -361,9 +362,9 @@ gtag('js', new Date());
       .cta-row {
         display: flex;
         flex-wrap: wrap;
-        gap: 14px;
+        gap: 12px;
         align-items: center;
-        margin-top: 24px;
+        margin: 0 0 18px;
       }
       .btn-shop {
         display: inline-flex;
@@ -579,14 +580,11 @@ gtag('js', new Date());
          it until the script removes it (no display rule here, so the
          UA stylesheet's [hidden] display:none still applies). */
       .ua1-cookie-banner {
-        position: fixed;
-        left: 0;
-        right: 0;
-        top: 0;
+        position: relative;
         z-index: 200;
         background: var(--bar-bg);
         border-bottom: 1px solid var(--gold-deep);
-        padding: 14px 20px calc(14px + env(safe-area-inset-top));
+        padding: 12px 20px;
       }
       .ua1-cookie-banner p {
         max-width: 1120px;
@@ -647,12 +645,32 @@ gtag('js', new Date());
         outline: 2px solid var(--ink);
         outline-offset: 2px;
       }
+      ::selection {
+        background: rgba(227, 179, 78, 0.30);
+        color: #f4ecdc;
+      }
+      .ku-price,
+      .audible-price,
+      .rating b {
+        font-variant-numeric: tabular-nums;
+      }
     </style>
   <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM Context" />
 <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Alex Savage — Books & Reader's Guides" />
 </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
+    <!-- Unified cookie consent banner (ads + analytics) for UK visitors only, until they choose.
+         US visitors never see it. Accept all loads Meta Pixel & GA analytics;
+         Analytics only enables GA analytics without Meta Pixel; Decline keeps both off. -->
+    <div id="ua1-cookie-banner" class="ua1-cookie-banner" hidden>
+      <p>We use cookies to measure ad performance and count site visits (<a href="privacy.html">Privacy</a>). Accept both, allow analytics only, or decline and browse as normal.</p>
+      <div class="ua1-cookie-buttons">
+        <button type="button" id="ua1-cookie-accept">Accept all</button>
+        <button type="button" id="ua1-cookie-analytics">Analytics only</button>
+        <button type="button" id="ua1-cookie-decline">Decline</button>
+      </div>
+    </div>
     <main id="main">
       <!-- ============ HERO ============ -->
       <div class="hero">
@@ -686,6 +704,12 @@ gtag('js', new Date());
               </div>
             </div>
 
+            <div class="cta-row">
+              <a class="btn-shop" href="https://www.amazon.com/dp/B0GHJ59SCV" target="_blank" rel="noopener">Read the Ebook on Amazon →</a>
+              <a class="btn-audible" href="https://links.alexsavageauthor.com/ua1?format=audible" target="_blank" rel="noopener">Listen on Audible — $0.99</a>
+              <a class="btn-ghost" href="#blurb">Read the opening</a>
+            </div>
+
             <div class="price-card">
               <p class="format-label">Ebook</p>
               <div class="ku-line">
@@ -700,12 +724,6 @@ gtag('js', new Date());
                 </div>
                 <p class="audible-copy">Prefer to listen? <strong>Get the full audiobook for just $0.99 with Audible membership</strong> — Victor Kaine, Ravenwick Academy and every fireball-vs-Glock showdown, ready to play.</p>
               </div>
-            </div>
-
-            <div class="cta-row">
-              <a class="btn-shop" href="https://www.amazon.com/dp/B0GHJ59SCV" target="_blank" rel="noopener">Read the Ebook on Amazon →</a>
-              <a class="btn-audible" href="https://links.alexsavageauthor.com/ua1?format=audible" target="_blank" rel="noopener">Listen on Audible — $0.99</a>
-              <a class="btn-ghost" href="#blurb">Read the opening</a>
             </div>
             <p class="cta-note">Ebook included with Kindle Unlimited. Audiobook $0.99 with Audible membership, via the Amazon listing. Prices checked against the Amazon listing, November 25, 2026.</p>
           </div>
@@ -830,17 +848,6 @@ gtag('js', new Date());
           <a class="btn-shop" href="https://www.amazon.com/dp/B0GHJ59SCV" target="_blank" rel="noopener">Read</a>
           <a class="btn-shop btn-shop-audio" href="https://links.alexsavageauthor.com/ua1?format=audible" target="_blank" rel="noopener">Listen</a>
         </div>
-      </div>
-    </div>
-    <!-- Unified cookie consent banner (ads + analytics) for UK visitors only, until they choose.
-         US visitors never see it. Accept all loads Meta Pixel & GA analytics;
-         Analytics only enables GA analytics without Meta Pixel; Decline keeps both off. -->
-    <div id="ua1-cookie-banner" class="ua1-cookie-banner" hidden>
-      <p>We use cookies to measure ad performance and count site visits (<a href="privacy.html">Privacy</a>). Accept both, allow analytics only, or decline and browse as normal.</p>
-      <div class="ua1-cookie-buttons">
-        <button type="button" id="ua1-cookie-accept">Accept all</button>
-        <button type="button" id="ua1-cookie-analytics">Analytics only</button>
-        <button type="button" id="ua1-cookie-decline">Decline</button>
       </div>
     </div>
     <script>

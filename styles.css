@@ -1961,7 +1961,7 @@ p.formats {
   margin: 18px 0 0;
   font-family: var(--font-mono);
   font-size: 12px;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.02em;
   line-height: 1.7;
   color: var(--text-secondary);
 }
@@ -2233,9 +2233,8 @@ nav.jump a:hover {
   margin: 0 0 16px;
 }
 .g-sec p.free-note {
-  background-color: var(--bg-surface);
-  border: 1px solid var(--border-subtle);
-  border-left: 2px solid var(--accent-secondary);
+  background-color: rgba(217, 155, 67, 0.04);
+  border: 1px solid rgba(217, 155, 67, 0.30);
   border-radius: var(--radius-sm);
   padding: 12px 16px;
   font-size: 14px;
@@ -2953,4 +2952,12 @@ table, td, th,
 .hero-meta, .series-meta-line, .ro-series-meta,
 .section-head .number, .mono-meta, .meta-note {
   font-variant-numeric: tabular-nums;
+}
+
+::selection {
+  background: rgba(217, 155, 67, 0.30);
+  color: #f6f4ef;
+}
+input, textarea {
+  caret-color: var(--accent-secondary);
 }
