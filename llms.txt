@@ -50,3 +50,10 @@
 ## Extended Machine Reference
 
 - Full Reference Dossier (llms-full.txt): https://alexsavageauthor.com/llms-full.txt
+
+## Interactive Tools & Translated Editions
+
+- [Romance for Men & Haremlit Finder](https://alexsavageauthor.com/romance-for-men-finder.html): Filterable 93-series finder (pairing type, heat level, setting, completion, audiobook availability; zero signup).
+- [Harem LitRPG Audiobook Directory](https://alexsavageauthor.com/harem-audiobooks-directory.html): Filterable 15-series audiobook directory (narrator, cast size, Book 1 runtime, completed runs).
+- [Deutsch Editions](https://alexsavageauthor.com/de/): Ravenwick-Akademie (Bands 1-4) and Der Kriegsmagier von Arkley Band 2.
+- [Español Editions](https://alexsavageauthor.com/es/): Academia Ravenwick (Libros 1-4) and El mago de guerra de Arkley (Libros 1-2).
