@@ -46,3 +46,7 @@
 - Audible Author Page (UK): https://www.audible.co.uk/author/Alex-Savage/B0GHNM9MHZ
 - Goodreads: https://www.goodreads.com/author/show/55644579.Alex_Savage
 - Harem-Lit Hub: https://harem-lit.com/
+
+## Extended Machine Reference
+
+- Full Reference Dossier (llms-full.txt): https://alexsavageauthor.com/llms-full.txt

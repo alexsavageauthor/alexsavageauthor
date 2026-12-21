@@ -1,0 +1,74 @@
+name: Ping IndexNow on deploy
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**.html'
+      - 'sitemap.xml'
+      - 'llms.txt'
+      - 'llms-full.txt'
+      - 'feed.xml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          fetch-depth: 2
+
+      - name: Submit changed URLs to IndexNow
+        run: |
+          python3 - <<'PY'
+          import json, subprocess, urllib.request, os
+
+          host = "alexsavageauthor.com"
+          key = "11e6c52a06597c0185d6cff4ba8ee555"
+          key_loc = f"https://{host}/{key}.txt"
+
+          urls = set()
+          try:
+              diff = subprocess.check_output(
+                  ["git", "diff", "--name-only", "HEAD~1", "HEAD"], text=True
+              ).splitlines()
+          except Exception:
+              diff = []
+
+          for f in diff:
+              if f.endswith(".html") and not f.startswith(("google", "404", "free-sample", "sample-thanks", "privacy", "search")):
+                  if f == "index.html":
+                      urls.add(f"https://{host}/")
+                  elif f.endswith("/index.html"):
+                      urls.add(f"https://{host}/{f[:-10]}")
+                  else:
+                      urls.add(f"https://{host}/{f}")
+              elif f in ("sitemap.xml", "llms.txt", "llms-full.txt", "feed.xml"):
+                  urls.add(f"https://{host}/")
+
+          if not urls:
+              urls = {f"https://{host}/", f"https://{host}/guides.html"}
+
+          payload = json.dumps({
+              "host": host,
+              "key": key,
+              "keyLocation": key_loc,
+              "urlList": sorted(urls)[:50],
+          }).encode("utf-8")
+
+          req = urllib.request.Request(
+              "https://api.indexnow.org/indexnow",
+              data=payload,
+              headers={"Content-Type": "application/json; charset=utf-8"},
+              method="POST",
+          )
+          try:
+              with urllib.request.urlopen(req, timeout=20) as r:
+                  print(f"IndexNow HTTP {r.status} for {len(urls)} URLs")
+          except Exception as e:
+              print(f"IndexNow non-fatal response: {e}")
+          PY
