@@ -706,7 +706,7 @@ gtag('js', new Date());
 
             <div class="cta-row">
               <a class="btn-shop" href="https://www.amazon.com/dp/B0GHJ59SCV" target="_blank" rel="noopener">Read the Ebook on Amazon →</a>
-              <a class="btn-audible" href="https://links.alexsavageauthor.com/ua1?format=audible" target="_blank" rel="noopener">Listen on Audible — $0.99</a>
+              <a class="btn-audible" href="https://links.alexsavageauthor.com/ua1?format=audible" target="_blank" rel="noopener">Listen on Audible</a>
               <a class="btn-ghost" href="#blurb">Read the opening</a>
             </div>
 
@@ -719,13 +719,12 @@ gtag('js', new Date());
               <div class="audible-block">
                 <p class="format-label" style="color: var(--gold);">Audiobook · Audible</p>
                 <div class="audible-top">
-                  <span class="audible-price">$0.99</span>
-                  <span class="audible-label">on Audible <em>with membership</em></span>
+                  <span class="audible-label">Available on Audible <em>with membership</em></span>
                 </div>
-                <p class="audible-copy">Prefer to listen? <strong>Get the full audiobook for just $0.99 with Audible membership</strong> — Victor Kaine, Ravenwick Academy and every fireball-vs-Glock showdown, ready to play.</p>
+                <p class="audible-copy"><strong>Narrated by Summer Moon &middot; 10 hrs 34 mins.</strong> Victor Kaine, Ravenwick Academy, and every fireball-vs-Glock showdown, ready to play. Check Amazon/Audible for current regional membership pricing.</p>
               </div>
             </div>
-            <p class="cta-note">Ebook included with Kindle Unlimited. Audiobook $0.99 with Audible membership, via the Amazon listing. Prices checked against the Amazon listing, November 25, 2026.</p>
+            <p class="cta-note">Ebook included with Kindle Unlimited. Audiobook available on Audible (check the Amazon listing for current regional pricing). Listing details checked December 21, 2026.</p>
           </div>
         </div>
       </div>
@@ -809,7 +808,7 @@ gtag('js', new Date());
             </div>
             <div class="detail">
               <dt>Read or listen</dt>
-              <dd>Ebook free with KU · Audiobook $0.99 on Audible</dd>
+              <dd>Ebook free with KU · Audible (Summer Moon, 10h 34m)</dd>
             </div>
           </dl>
         </div>
@@ -825,6 +824,13 @@ gtag('js', new Date());
             </div>
             <a class="btn-ghost" href="https://www.amazon.com/dp/B0GHYNL3JF" target="_blank" rel="noopener">Get Book 2 on Amazon →</a>
           </div>
+          <div class="series-box" style="margin-top: 18px; background: linear-gradient(120deg, #1b0f2e, #12081f);">
+            <div>
+              <h3>Want a free Ravenwick bonus story first?</h3>
+              <p>Get <em>A Day in the Life of the Battle Mage</em> free via BookFunnel and join Alex Savage&rsquo;s reader list for new release alerts and audio announcements.</p>
+            </div>
+            <a class="btn-ghost" href="https://dl.bookfunnel.com/vhv0c6fvo0" target="_blank" rel="noopener">Get the Free Story →</a>
+          </div>
         </div>
       </section>
     </main>
@@ -832,7 +838,7 @@ gtag('js', new Date());
     <footer class="site">
       <div class="wrap">
         <p><em>Undercover Archmage: A Magic Academy Adventure</em> (Ravenwick Academy Book 1) by Alex Savage · <a href="https://alexsavageauthor.com">alexsavageauthor.com</a></p>
-        <p>Prices and ratings as listed on Amazon and Goodreads, November 25, 2026 — they can change; the Amazon listing is the one that counts. This page uses the Meta Pixel to measure visits and Amazon-button clicks for the Undercover Archmage ad campaign.</p>
+        <p>Ratings and availability as listed on Amazon and Goodreads, checked December 21, 2026 — they can change; the Amazon listing is the one that counts. This page uses the Meta Pixel to measure visits and Amazon-button clicks for the Undercover Archmage ad campaign.</p>
       </div>
     </footer>
 
@@ -842,7 +848,7 @@ gtag('js', new Date());
         <img src="assets/covers/ua1-200.webp" alt="" width="40" height="55" loading="lazy" />
         <div class="bar-text">
           <div class="bar-title">Undercover Archmage</div>
-          <div class="bar-sub">Ebook $0.00 with Kindle Unlimited <span>· Audiobook $0.99 on Audible</span></div>
+          <div class="bar-sub">Ebook $0.00 with Kindle Unlimited <span>· Audiobook on Audible (Summer Moon)</span></div>
         </div>
         <div class="bar-actions">
           <a class="btn-shop" href="https://www.amazon.com/dp/B0GHJ59SCV" target="_blank" rel="noopener">Read</a>
@@ -903,13 +909,13 @@ gtag('js', new Date());
       var audibleStrong = document.querySelector('.audible-copy strong');
       if (audibleStrong) audibleStrong.textContent = 'Get the full audiobook with Audible membership';
       var ctaNote = document.querySelector('.cta-note');
-      if (ctaNote) ctaNote.textContent = 'Ebook included with Kindle Unlimited. Audiobook with Audible membership, via the Amazon listing. Prices checked against the Amazon listing, November 25, 2026.';
+      if (ctaNote) ctaNote.textContent = 'Ebook included with Kindle Unlimited. Audiobook available on Audible (check the Amazon listing for current regional pricing). Listing details checked December 21, 2026.';
       var barSub = document.querySelector('.bar-sub');
-      if (barSub) barSub.innerHTML = 'Ebook £0.00 with Kindle Unlimited <span>· Audiobook on Audible</span>';
+      if (barSub) barSub.innerHTML = 'Ebook £0.00 with Kindle Unlimited <span>· Audiobook on Audible (Summer Moon)</span>';
       document.querySelectorAll('.detail dt').forEach(function (dt) {
         if (dt.textContent.trim() === 'Read or listen') {
           var dd = dt.parentElement && dt.parentElement.querySelector('dd');
-          if (dd) dd.textContent = 'Ebook free with KU · Audiobook on Audible';
+          if (dd) dd.textContent = 'Ebook free with KU · Audible (Summer Moon, 10h 34m)';
         }
       });
       var metaDesc = document.querySelector('meta[name="description"]');
