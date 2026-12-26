@@ -68,3 +68,20 @@
 - **Guide Free-Novella Note (`.g-sec p.free-note`):** Quiet architectural surface inset (`--bg-surface`, `1px solid var(--border-subtle)` with a `2px solid var(--accent-secondary)` left brass rule, `14px`, `--text-secondary`, `max-width: 65ch`) so the link meets WCAG AA/AAA contrast without competing with the numbered entries.
 - **Reader's Guide Entries (`.container > .pick` & `.container > .pick.own`):** Numbered entries capped at `65ch`, separated by a single `1px solid var(--border-subtle)` bottom rule (suppressed on `:last-child` to avoid double rules before `.g-sec`). Uses `var(--font-display)` for titles, `var(--font-mono)` for `.n` (`--accent-secondary`) and `.by` (`--text-secondary` for WCAG AAA contrast), `16px / 1.65` for `.take p`, and a wrapping flex `.more` link row (`44px` tap targets on mobile) supporting one or multiple links (e.g., book page + Audible). Own-book entries (`.pick.own`) display a `2:3` book cover (`aspect-ratio: 2 / 3; object-fit: cover; border: 1px solid var(--border-strong); border-radius: var(--radius-sm)`).
 - **Comparison Tables (`.tbl-wrap table.picks`):** Pure-CSS sticky header, underlined `--accent-secondary` series links in column 1, `nowrap` book counts on desktop, and clean `overflow-wrap: break-word` wrapping on long deciding columns (e.g., narrator + runtime). Below `600px`, columns 2 (Author) and 3 (Start with) are hidden so Series, Books, and the deciding column fit without sideways scroll; author and Book 1 remain present in every numbered entry immediately below.
+
+## 8. Accessibility, Contrast & 5-Width QA
+- **Live token note:** `styles.css` defines `--text-muted: #A09B93` (brighter than the legacy `#726F6A` shown in §2). Treat `styles.css` as the live source of truth; do not regress `#A09B93` back to `#726F6A`.
+- **Verified WCAG contrast ratios** (`>= 4.5:1` normal text, `>= 3:1` large text / essential control boundaries):
+  - `#F2EFE9` (`--text-primary`) on `#121214`: **`16.30:1`** (AAA)
+  - `#D4A359` (`--accent-secondary`) on `#121214` / `#1A1A1E`: **`8.18:1`** / **`7.59:1`** (AAA)
+  - `#A8A49E` (`--text-secondary`) on `#121214` / `#1A1A1E`: **`7.55:1`** / **`7.00:1`** (AAA)
+  - `#A09B93` (`--text-muted`) on `#121214` / `#1A1A1E`: **`6.78:1`** / **`6.28:1`** (AA/AAA)
+  - `#121214` on `#E05A2B` (`--accent-primary`) & `#E05A2B` on `#121214`: **`5.05:1`** (AA)
+  - `#3E3E47` (`--border-strong`) on `#121214` / `#1A1A1E`: **`1.77:1`** / **`1.64:1`** — decorative separators only; never rely on border contrast alone for essential control state.
+- **Accessibility baselines:**
+  - `12px` house text floor across all visible UI labels, metadata, filter buttons, table headers, and kickers (WCAG sets no universal `12px` minimum).
+  - Zoom-safe `clamp()` using `rem + vw` (never pure `vw`), verified with real **200% browser zoom** rather than trusting unit syntax alone.
+  - Cover rules intentionally omit CSS `aspect-ratio` (keeping `height: auto; object-fit: contain;`) so each `<img>`'s HTML `width`/`height` presentational hints reserve its exact intrinsic ratio (`5:8`, `2:3`, or Ravenwick `354×500`) without cropping, dark gaps, or `0px` lazy-load collapse (both `aspect-ratio: auto` and `aspect-ratio: revert` override HTML hints in Chromium).
+  - `@media (prefers-reduced-motion: reduce)` zeroes `animation-duration`, `animation-delay`, `transition-duration`, and `transition-delay`, and disables smooth scrolling.
+- **Mandatory 5-width QA:** Inspect real rendered screenshots at **`320×568`**, **`360×800`**, **`390×844`**, **`820×1180`**, and **`1440×900`** — verify zero document or nested overflow (including `.filter-row` at `320px` and `1220px`), `>= 44px` standalone mobile controls, unobstructed `:focus-visible`, Escape menu dismissal + focus restoration, and non-404 buy/signup destinations.
+- **Advisory check:** Run `python3 ~/.agents/skills/author-site-design/scripts/audit_design_tokens.py --fail-a11y index.html` (heuristic only — never a substitute for real browser verification).

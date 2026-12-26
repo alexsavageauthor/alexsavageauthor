@@ -48,6 +48,14 @@ html {
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
 
 body {
@@ -447,7 +455,7 @@ nav.site .links a.nav-accent:hover {
 .section-title {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: clamp(32px, 4.5vw, 48px);
+  font-size: clamp(2rem, 1.55rem + 1.8vw, 3rem);
   line-height: 1.05;
   letter-spacing: -0.01em;
   text-transform: uppercase;
@@ -501,7 +509,7 @@ header.hero {
 .hero-title {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: clamp(48px, 8vw, 88px);
+  font-size: clamp(3rem, 2rem + 3.8vw, 5.5rem);
   line-height: 0.96;
   letter-spacing: -0.015em;
   text-transform: uppercase;
@@ -510,7 +518,7 @@ header.hero {
 }
 
 .hero-tagline {
-  font-size: clamp(17px, 2vw, 20px);
+  font-size: clamp(1.0625rem, 0.98rem + 0.35vw, 1.25rem);
   line-height: 1.55;
   color: var(--text-secondary);
   max-width: 54ch;
@@ -574,7 +582,6 @@ header.hero {
 
 .book-cover {
   width: 100%;
-  aspect-ratio: 2 / 3;
   object-fit: cover;
   display: block;
 }
@@ -657,7 +664,7 @@ header.hero {
   border-radius: var(--radius-sm);
   color: var(--text-secondary);
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 500;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -681,12 +688,13 @@ header.hero {
 
 @media (min-width: 1220px) {
   .filter-row {
-    flex-wrap: nowrap;
-    gap: 8px;
+    flex-wrap: wrap;
+    gap: 6px;
   }
   .filter-btn {
     flex: 1 1 auto;
-    padding: 10px 10px;
+    padding: 10px 6px;
+    letter-spacing: 0.01em;
   }
 }
 
@@ -935,7 +943,7 @@ header.hero {
 .newsletter-strip h2 {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: clamp(28px, 3.8vw, 40px);
+  font-size: clamp(1.75rem, 1.45rem + 1.2vw, 2.5rem);
   line-height: 1.08;
   text-transform: uppercase;
   color: var(--text-primary);
@@ -1145,7 +1153,7 @@ header.hero {
 .community-panel h2 {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: clamp(24px, 3vw, 32px);
+  font-size: clamp(1.5rem, 1.3rem + 0.8vw, 2rem);
   line-height: 1.08;
   text-transform: uppercase;
   color: var(--text-primary);
@@ -1391,7 +1399,7 @@ main > section {
 .section-head h2 {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: clamp(28px, 4vw, 42px);
+  font-size: clamp(1.75rem, 1.4rem + 1.4vw, 2.625rem);
   line-height: 1.05;
   text-transform: uppercase;
   letter-spacing: -0.01em;
@@ -1411,7 +1419,7 @@ main > section {
 .ro-hero h1 {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: clamp(38px, 6vw, 64px);
+  font-size: clamp(2.375rem, 1.7rem + 2.6vw, 4rem);
   line-height: 1.0;
   letter-spacing: -0.015em;
   text-transform: uppercase;
@@ -1462,12 +1470,11 @@ main > section {
 }
 .ro-pick-cover img {
   width: 100%;
-  aspect-ratio: 2 / 3;
   object-fit: cover;
 }
 .ro-pick-card .want {
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -1516,7 +1523,6 @@ main > section {
 }
 .ro-series-thumb img {
   width: 100%;
-  aspect-ratio: 2 / 3;
   object-fit: cover;
 }
 .ro-series-head h3 {
@@ -1524,7 +1530,7 @@ main > section {
 }
 .ro-series-meta {
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 12px;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--text-secondary);
@@ -1563,7 +1569,7 @@ main > section {
   display: inline-flex;
   align-items: center;
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 12px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--accent-secondary);
@@ -1603,7 +1609,7 @@ main > section {
 .ro-h2 {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: clamp(28px, 4vw, 38px);
+  font-size: clamp(1.75rem, 1.48rem + 1.05vw, 2.375rem);
   text-transform: uppercase;
   margin: 0 0 24px;
   color: var(--text-primary);
@@ -1664,7 +1670,7 @@ main > section {
 .series-hero h1 {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: clamp(40px, 6.5vw, 72px);
+  font-size: clamp(2.5rem, 1.7rem + 3.1vw, 4.5rem);
   line-height: 0.98;
   letter-spacing: -0.015em;
   text-transform: uppercase;
@@ -1676,7 +1682,7 @@ main > section {
   color: var(--accent-secondary);
 }
 .series-hero .deck {
-  font-size: clamp(17px, 2vw, 20px);
+  font-size: clamp(1.0625rem, 0.98rem + 0.35vw, 1.25rem);
   line-height: 1.55;
   color: var(--text-secondary);
   max-width: 65ch;
@@ -1692,7 +1698,7 @@ main > section {
 .series-prose h2 {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: clamp(24px, 3vw, 32px);
+  font-size: clamp(1.5rem, 1.3rem + 0.8vw, 2rem);
   text-transform: uppercase;
   color: var(--text-primary);
   margin: 32px 0 12px;
@@ -1746,7 +1752,6 @@ main > section {
 }
 .series-reading-card .rc-cover img {
   width: 100%;
-  aspect-ratio: 2 / 3;
   object-fit: cover;
 }
 .series-reading-card .rc-eyebrow {
@@ -1808,7 +1813,6 @@ main > section {
 }
 .book-hero .cover-col img {
   width: 100%;
-  aspect-ratio: 2 / 3;
   object-fit: cover;
 }
 /* Keep cover clean: move legacy floating badge into quiet top bar */
@@ -1820,7 +1824,7 @@ main > section {
   border-bottom: 1px solid var(--border-subtle);
   padding: 8px 12px;
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -1838,7 +1842,7 @@ main > section {
 .book-hero h1 {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: clamp(36px, 5.5vw, 60px);
+  font-size: clamp(2.25rem, 1.65rem + 2.3vw, 3.75rem);
   line-height: 1.0;
   text-transform: uppercase;
   margin: 0 0 16px;
@@ -1903,7 +1907,7 @@ main > section {
 .book-section h2 {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: clamp(26px, 3.5vw, 36px);
+  font-size: clamp(1.625rem, 1.38rem + 0.95vw, 2.25rem);
   text-transform: uppercase;
   margin: 0 0 16px;
   color: var(--text-primary);
@@ -2007,7 +2011,6 @@ p.formats a:hover {
 }
 .next-book img {
   width: 120px;
-  aspect-ratio: 2 / 3;
   object-fit: cover;
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-sm);
@@ -2102,7 +2105,7 @@ p.formats a:hover {
 .genre-hero h1 {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: clamp(34px, 5.2vw, 58px);
+  font-size: clamp(2.125rem, 1.55rem + 2.2vw, 3.625rem);
   line-height: 1.04;
   letter-spacing: -0.015em;
   text-transform: uppercase;
@@ -2111,7 +2114,7 @@ p.formats a:hover {
   max-width: 24ch;
 }
 .genre-hero .deck {
-  font-size: clamp(17px, 2vw, 20px);
+  font-size: clamp(1.0625rem, 0.98rem + 0.35vw, 1.25rem);
   line-height: 1.55;
   color: var(--text-secondary);
   max-width: 65ch;
@@ -2210,7 +2213,7 @@ nav.jump a:hover {
 .genre-prose h2 {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: clamp(26px, 3.6vw, 36px);
+  font-size: clamp(1.625rem, 1.38rem + 0.95vw, 2.25rem);
   line-height: 1.08;
   text-transform: uppercase;
   color: var(--text-primary);
@@ -2262,7 +2265,7 @@ nav.jump a:hover {
   text-align: left;
   padding: 14px 16px;
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -2409,7 +2412,6 @@ nav.jump a:hover {
 }
 .container > .pick.own img {
   width: 110px;
-  aspect-ratio: 2 / 3;
   object-fit: cover;
   display: block;
   border: 1px solid var(--border-strong);
@@ -2461,7 +2463,6 @@ nav.jump a:hover {
 }
 .feat-book img {
   width: 100%;
-  aspect-ratio: 2 / 3;
   object-fit: cover;
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-sm);
@@ -2670,7 +2671,7 @@ nav.jump a:hover {
 .pt-hero h1 {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: clamp(38px, 6vw, 64px);
+  font-size: clamp(2.375rem, 1.7rem + 2.6vw, 4rem);
   line-height: 1.0;
   text-transform: uppercase;
   margin: 0 0 14px;
@@ -2689,7 +2690,7 @@ nav.jump a:hover {
 .sec-head {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: clamp(28px, 4vw, 40px);
+  font-size: clamp(1.75rem, 1.45rem + 1.2vw, 2.5rem);
   text-transform: uppercase;
   margin: 0 0 10px;
   color: var(--text-primary);
@@ -2739,7 +2740,7 @@ nav.jump a:hover {
 .utility-page h1 {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: clamp(34px, 5vw, 52px);
+  font-size: clamp(2.125rem, 1.65rem + 1.8vw, 3.25rem);
   text-transform: uppercase;
   margin: 0 0 16px;
 }
@@ -2819,7 +2820,6 @@ nav.jump a:hover {
 .next-book img,
 .container > .pick.own img,
 .feat-book img {
-  aspect-ratio: auto;
   height: auto;
   object-fit: contain;
 }
@@ -2903,7 +2903,7 @@ nav.jump a:hover {
 .guide-hub-kicker {
   display: block;
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 12px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--accent-secondary);
