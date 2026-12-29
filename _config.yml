@@ -1,6 +1,8 @@
 # GitHub Pages build settings.
 # Internal files stay in the repo (the brand scripts read them) but are not published.
 # Added 2026-11-21: the brand strategy doc and deploy files were publicly readable.
+include:
+  - .well-known
 exclude:
   - brand
   - deploy.sh
